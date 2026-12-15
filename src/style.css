@@ -634,6 +634,91 @@ nav a:hover {
   stroke: #4fb8cc;
 }
 
+/* ===== Contato ===== */
+.contato-lista {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+  max-width: 900px;
+}
+
+.contato-item {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 18px 22px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.03);
+  color: #e8eaed;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.contato-item:hover {
+  border-color: #4fb8cc;
+}
+
+.contato-icone {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 48px;
+  height: 48px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+}
+
+.contato-icone svg {
+  width: 22px;
+  height: 22px;
+  fill: #e8eaed;
+}
+
+.contato-icone .traco {
+  fill: none;
+  stroke: #e8eaed;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.contato-texto {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.contato-texto small {
+  font: 12px "JetBrains Mono";
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #8f979f;
+}
+
+.contato-texto b {
+  font-size: 17px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.contato-seta {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: #8f979f;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.contato-item:hover .contato-seta {
+  stroke: #4fb8cc;
+}
+
 /* ===== Rodapé ===== */
 footer {
   padding: 57px 0 95px;
@@ -786,6 +871,24 @@ footer {
   .stack-linha {
     grid-template-columns: 1fr;
     gap: 4px;
+  }
+
+  .contato-lista {
+    grid-template-columns: 1fr;
+  }
+
+  .contato-item {
+    padding: 14px;
+    gap: 12px;
+  }
+
+  .contato-icone {
+    width: 40px;
+    height: 40px;
+  }
+
+  .contato-texto b {
+    font-size: 14px;
   }
 
   .stack-linha p {
