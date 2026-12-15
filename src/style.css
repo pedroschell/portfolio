@@ -393,11 +393,12 @@ h2 {
 .projeto-imagem {
   background: rgba(0, 0, 0, 0.25);
   border-bottom: 1px solid rgba(79, 184, 204, 0.22);
-  padding: 19px;
 }
 
 .projeto-imagem svg {
-  max-height: 208px;
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .projeto-corpo {
@@ -477,12 +478,12 @@ h2 {
 
 .svg-texto {
   fill: #8f979f;
-  font: 9px "JetBrains Mono";
+  font: 10px "JetBrains Mono";
 }
 
 .svg-valor {
   fill: #e8eaed;
-  font: 600 11px "JetBrains Mono";
+  font: 600 12px "JetBrains Mono";
 }
 
 /* ===== Hero: coluna da direita (fluxograma) ===== */
@@ -826,19 +827,19 @@ footer .rodape-licenca a:hover {
 
 .svg-texto-botao {
   fill: #0a0b0d;
-  font: 700 10px "JetBrains Mono";
+  font: 700 11px "JetBrains Mono";
 }
 
 .svg-anel-fundo {
   fill: none;
   stroke: rgba(255, 255, 255, 0.09);
-  stroke-width: 8;
+  stroke-width: 10;
 }
 
 .svg-anel-valor {
   fill: none;
   stroke: #4fb8cc;
-  stroke-width: 8;
+  stroke-width: 10;
 }
 
 /* ===== Celular ===== */
