@@ -721,10 +721,62 @@ nav a:hover {
 
 /* ===== Rodapé ===== */
 footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 24px;
   padding: 57px 0 95px;
   color: #8f979f;
   border-top: 1px solid rgba(255, 255, 255, 0.1);
-  font: 16px "JetBrains Mono";
+  font: 15px "JetBrains Mono";
+}
+
+footer p {
+  margin: 0 0 6px;
+}
+
+footer .rodape-licenca {
+  margin: 0;
+  font-size: 14px;
+}
+
+footer .rodape-licenca a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+footer .rodape-licenca a:hover {
+  color: #4fb8cc;
+}
+
+.rodape-icones {
+  display: flex;
+  gap: 22px;
+  margin-right: 80px;
+}
+
+.rodape-icones svg {
+  width: 26px;
+  height: 26px;
+  fill: #8f979f;
+}
+
+.rodape-icones .traco {
+  fill: none;
+  stroke: #8f979f;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.rodape-icones a:hover svg {
+  fill: #4fb8cc;
+}
+
+.rodape-icones a:hover .traco {
+  fill: none;
+  stroke: #4fb8cc;
 }
 
 /* ===== Acabamento dos SVGs ilustrativos ===== */
