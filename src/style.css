@@ -506,6 +506,12 @@ nav a {
   text-decoration: none;
 }
 
+.nav-links a + a::before {
+  content: "·";
+  margin: 0 0.6em;
+  color: #8f979f;
+}
+
 nav a:hover {
   color: #4fb8cc;
 }
@@ -605,16 +611,14 @@ footer {
   .nav-links {
     grid-row: 2;
     grid-column: 1 / -1;
-    display: block;
-    text-align: left;
-    overflow-x: auto;
-    white-space: nowrap;
-    scrollbar-width: none;
-    mask-image: linear-gradient(to right, black 88%, transparent);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+    white-space: normal;
   }
 
-  .nav-links::-webkit-scrollbar {
-    display: none;
+  .nav-links a + a::before {
+    content: none;
   }
 
   .hero {
