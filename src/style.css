@@ -94,6 +94,7 @@ h1 em {
 
 .botoes {
   display: flex;
+  align-items: center;
   gap: 15px;
   margin-top: 38px;
   flex-wrap: wrap;
@@ -489,42 +490,20 @@ h2 {
   font: 600 11px "JetBrains Mono";
 }
 
-/* ===== Hero: coluna da direita (identidade + fluxograma) ===== */
+/* ===== Hero: coluna da direita (fluxograma) ===== */
 .hero-direita {
   display: flex;
   flex-direction: column;
   gap: 38px;
 }
 
-.identidade {
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  gap: 26px;
-}
-
-.foto {
-  width: clamp(200px, 6vw, 123px);
-  height: auto;
-  aspect-ratio: 1;
+.botoes .foto {
+  width: 72px;
+  height: 72px;
+  margin-left: 5px;
   object-fit: cover;
-  border-radius: 200px;
+  border-radius: 50%;
   border: 1px solid rgba(79, 184, 204, 0.22);
-  box-shadow: none;
-  flex: none;
-}
-
-.identidade .rotulo {
-  white-space: nowrap;
-  font-size: medium;
-  letter-spacing: 0.1em;
-  text-align: right;
-}
-
-@media (max-width:700px) {
-  .identidade .rotulo {
-    letter-spacing: 0.04em;
-  }
 }
 
 nav a {
@@ -640,17 +619,25 @@ footer {
     padding: 40px 0 56px;
   }
 
-  .identidade {
-    justify-content: space-between;
+  .hero .botoes {
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 10px;
   }
 
-  .identidade .rotulo {
-    white-space: normal;
-    text-align: left;
+  .hero .botoes a.primario {
+    padding: 14px 22px;
   }
 
-  .foto {
-    width: 120px;
+  .hero .botoes a.icone {
+    width: 48px;
+    height: 48px;
+  }
+
+  .botoes .foto {
+    width: 64px;
+    height: 64px;
+    margin-left: 0;
   }
 
   h1 {
