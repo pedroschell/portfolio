@@ -139,6 +139,19 @@ h1 em {
   fill: #4fb8cc;
 }
 
+.botoes a.icone .traco {
+  fill: none;
+  stroke: #e8eaed;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.botoes a.icone:hover .traco {
+  fill: none;
+  stroke: #4fb8cc;
+}
+
 .botoes a.primario {
   background: #4fb8cc;
   color: #0a0b0d;
