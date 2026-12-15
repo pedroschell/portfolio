@@ -14,20 +14,8 @@
   src: url('/fonts/space-grotesk.woff2') format('woff2');
 }
 
-/* ===== Cores e tamanhos base ===== */
-:root {
-  --ac: #4fb8cc;
-  --line: rgba(79,184,204,.22);
-  --glow: rgba(79,184,204,.05);
-  --fg: #e8eaed;
-  --mut: #8f979f;
-  --bd: #ffffff1a;
-  --card: #ffffff07;
-}
-
 html {
   scroll-behavior: smooth;
-  font-size: clamp(16px,.55vw + 11px,22px);
 }
 
 * {
@@ -36,112 +24,112 @@ html {
 
 body {
   margin: 0;
-  background: radial-gradient(ellipse at 15% -10%,#0a2a331a,transparent 50%),#0a0b0d;
-  color: var(--fg);
-  font: 1rem/1.6 "Space Grotesk",sans-serif;
+  background: radial-gradient(ellipse at 15% -10%, rgba(10, 42, 51, 0.1), transparent 50%), #0a0b0d;
+  color: #e8eaed;
+  font: 19px/1.6 "Space Grotesk", sans-serif;
 }
 
 .container {
   max-width: 2200px;
   margin: 0 auto;
-  padding: 0 clamp(1.5rem,5vw,7rem);
+  padding: 0 clamp(28px, 5vw, 132px);
 }
 
 .mono {
-  font-family: "JetBrains Mono",monospace;
+  font-family: "JetBrains Mono", monospace;
 }
 
 /* ===== Topo ===== */
 nav {
   display: flex;
   justify-content: space-between;
-  padding: 1.6rem 0;
-  font: .8rem "JetBrains Mono";
-  color: var(--mut);
+  padding: 30px 0;
+  font: 15px "JetBrains Mono";
+  color: #8f979f;
 }
 
 nav b {
-  color: var(--ac);
+  color: #4fb8cc;
 }
 
 /* ===== Hero: título, foto e fluxograma ===== */
 .hero {
   display: grid;
-  gap: 3rem;
+  gap: 57px;
   align-items: center;
-  padding: 3rem 0 4rem;
-  min-height: calc(100svh - 4rem);
+  padding: 57px 0 76px;
+  min-height: calc(100svh - 76px);
 }
 
-@media(min-width:1000px) {
+@media (min-width:1000px) {
   .hero {
     grid-template-columns: 0.85fr 1.4fr;
   }
 }
 
 .rotulo {
-  font: 500 .78rem "JetBrains Mono";
-  color: var(--ac);
-  letter-spacing: .12em;
+  font: 500 15px "JetBrains Mono";
+  color: #4fb8cc;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
 }
 
 h1 {
-  font-size: clamp(2.8rem,5.2vw,6rem);
-  line-height: .98;
-  letter-spacing: -.04em;
-  margin: .6rem 0 1.4rem;
+  font-size: clamp(53px, 5.2vw, 114px);
+  line-height: 0.98;
+  letter-spacing: -0.04em;
+  margin: 11px 0 26px;
 }
 
 h1 em {
   font-style: normal;
-  color: var(--ac);
+  color: #4fb8cc;
 }
 
 .hero-descricao {
-  color: var(--mut);
-  max-width: 36rem;
-  font-size: 1.1rem;
+  color: #8f979f;
+  max-width: 681px;
+  font-size: 21px;
 }
 
 .botoes {
   display: flex;
-  gap: .8rem;
-  margin-top: 2rem;
+  gap: 15px;
+  margin-top: 38px;
   flex-wrap: wrap;
 }
 
 .botoes a {
-  padding: .75rem 1.4rem;
+  padding: 14px 26px;
   border-radius: 999px;
   text-decoration: none;
   font-weight: 500;
-  border: 1px solid var(--line);
-  color: var(--fg);
+  border: 1px solid rgba(79, 184, 204, 0.22);
+  color: #e8eaed;
 }
 
 .botoes a.primario {
-  background: var(--ac);
+  background: #4fb8cc;
   color: #0a0b0d;
-  border-color: var(--ac);
+  border-color: #4fb8cc;
 }
 
 /* ===== Card base e fluxograma animado (SVG) ===== */
 .cartao {
-  border: 1px solid var(--line);
-  border-radius: 1.2rem;
-  background: var(--card);
+  border: 1px solid rgba(79, 184, 204, 0.22);
+  border-radius: 23px;
+  background: rgba(255, 255, 255, 0.03);
   box-shadow: none;
 }
 
 .cartao-fluxograma {
-  padding: 1.4rem;
+  padding: 26px;
 }
 
 .fluxograma-titulo {
-  font: .72rem "JetBrains Mono";
-  color: var(--mut);
-  margin-bottom: .6rem;
+  font: 14px "JetBrains Mono";
+  color: #8f979f;
+  margin-bottom: 11px;
 }
 
 svg {
@@ -151,32 +139,36 @@ svg {
   display: block;
 }
 
+.fluxo-mobile {
+  display: none;
+}
+
 .no rect {
-  fill: #ffffff0c;
-  stroke: var(--bd);
+  fill: rgba(255, 255, 255, 0.05);
+  stroke: rgba(255, 255, 255, 0.1);
   rx: 12;
   width: 230px;
   height: 120px;
 }
 
 .no text {
-  fill: var(--fg);
+  fill: #e8eaed;
   font: 500 17px "JetBrains Mono";
   text-anchor: middle;
   dominant-baseline: central;
 }
 
 .no .no-detalhe {
-  fill: var(--mut);
+  fill: #8f979f;
   font-size: 13.5px;
 }
 
 .no.no-destaque rect {
-  stroke: var(--ac);
+  stroke: #4fb8cc;
 }
 
 .linha-fluxo {
-  stroke: var(--ac);
+  stroke: #4fb8cc;
   stroke-width: 2;
   fill: none;
   stroke-dasharray: 6 8;
@@ -191,96 +183,95 @@ svg {
 
 /* ===== Seções e faixa de números ===== */
 h2 {
-  font: 500 clamp(1rem,1.3vw,1.5rem) "JetBrains Mono",monospace;
-  letter-spacing: .14em;
+  font: 500 clamp(19px, 1.3vw, 28px) "JetBrains Mono", monospace;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--fg);
-  margin: 0 0 .8rem;
+  color: #e8eaed;
+  margin: 0 0 15px;
 }
 
 .secao {
-  padding: 3.5rem 0;
+  padding: 66px 0;
 }
 
 .subtitulo {
-  color: var(--mut);
-  max-width: 44rem;
-  margin: 0 0 2rem;
+  color: #8f979f;
+  max-width: 832px;
+  margin: 0 0 38px;
 }
 
 .numeros {
   display: grid;
-  gap: 1rem;
-  grid-template-columns: repeat(auto-fit,minmax(15rem,1fr));
-  margin-bottom: 1rem;
+  gap: 19px;
+  grid-template-columns: repeat(auto-fit, minmax(284px, 1fr));
+  margin-bottom: 19px;
 }
 
 .numeros div {
-  padding: 1.1rem 1.3rem;
+  padding: 21px 25px;
 }
 
 .numeros b {
-  color: var(--ac);
-  font: 700 clamp(1.5rem,2.2vw,2.6rem)/1.1 "Space Grotesk",sans-serif;
-  letter-spacing: -.03em;
+  color: #4fb8cc;
+  font: 700 clamp(28px, 2.2vw, 49px)/1.1 "Space Grotesk", sans-serif;
+  letter-spacing: -0.03em;
   display: block;
-  margin-bottom: .4rem;
+  margin-bottom: 8px;
 }
 
 .numeros span {
-  color: var(--mut);
-  font-size: .95rem;
+  color: #8f979f;
+  font-size: 18px;
 }
 
 /* ===== Experiência ===== */
 .linha-tempo {
   display: grid;
-  gap: 1.2rem;
+  gap: 23px;
 }
 
 .cargo {
-  padding: 1.3rem 1.6rem;
+  padding: 25px 30px;
 }
 
 .cargo-topo {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  gap: .4rem 1.5rem;
+  gap: 8px 28px;
 }
 
 .cargo h3 {
   margin: 0;
-  font: 600 1.15rem "Space Grotesk",sans-serif;
+  font: 600 22px "Space Grotesk", sans-serif;
 }
 
 .cargo-periodo {
-  font: .8rem "JetBrains Mono";
-  color: var(--ac);
+  font: 15px "JetBrains Mono";
+  color: #4fb8cc;
 }
 
 .cargo-empresa {
-  color: var(--mut);
-  margin: .3rem 0 1rem;
+  color: #8f979f;
+  margin: 6px 0 19px;
 }
 
 .cargo.estudos {
-  --ec: #b79cf2;
-  padding-block: 1.1rem;
-  border-left: 3px solid var(--ec);
+  padding-block: 21px;
+  border-left: 3px solid #b79cf2;
 }
 
 .cargo.estudos .cargo-periodo {
-  color: var(--ec);
+  color: #b79cf2;
 }
 
 .cargo.estudos .cargo-empresa {
-  margin-bottom: .5rem;
+  margin-bottom: 9px;
 }
 
 .cargo-desc {
-  margin: 0 0 .8rem;
-  color: var(--mut);
+  margin: 0 0 15px;
+  color: #8f979f;
 }
 
 .cargo-desc:last-child {
@@ -289,86 +280,86 @@ h2 {
 
 .etiqueta {
   display: inline-block;
-  margin-right: .6rem;
-  padding: .1rem .55rem;
-  border: 1px solid var(--ac);
+  margin-right: 11px;
+  padding: 2px 10px;
+  border: 1px solid #4fb8cc;
   border-radius: 999px;
-  font: .68rem "JetBrains Mono";
+  font: 13px "JetBrains Mono";
   text-transform: uppercase;
-  letter-spacing: .06em;
-  color: var(--ac);
+  letter-spacing: 0.06em;
+  color: #4fb8cc;
 }
 
 .cargo.estudos .etiqueta {
-  border-color: var(--ec);
-  color: var(--ec);
+  border-color: #b79cf2;
+  color: #b79cf2;
 }
 
 .cargo ul {
   margin: 0;
-  padding-left: 1.1rem;
+  padding-left: 21px;
   display: grid;
-  gap: .55rem;
-  color: var(--fg);
+  gap: 10px;
+  color: #e8eaed;
 }
 
 /* ===== Grade de cards e seção /stack ===== */
 .grade {
   display: grid;
-  gap: 1.2rem;
-  grid-template-columns: repeat(auto-fit,minmax(24rem,1fr));
+  gap: 23px;
+  grid-template-columns: repeat(auto-fit, minmax(454px, 1fr));
 }
 
 .cartao-stack {
-  padding: 1.4rem;
+  padding: 26px;
 }
 
 .cartao-stack h3 {
-  margin: 0 0 .8rem;
-  font: 500 .85rem "JetBrains Mono";
-  color: var(--ac);
+  margin: 0 0 15px;
+  font: 500 16px "JetBrains Mono";
+  color: #4fb8cc;
 }
 
 .etiquetas {
   display: flex;
   flex-wrap: wrap;
-  gap: .4rem;
+  gap: 8px;
 }
 
 .etiquetas span {
-  font: .75rem "JetBrains Mono";
-  border: 1px solid var(--line);
-  border-radius: .5rem;
-  padding: .1rem .55rem;
+  font: 14px "JetBrains Mono";
+  border: 1px solid rgba(79, 184, 204, 0.22);
+  border-radius: 9px;
+  padding: 2px 10px;
 }
 
 .stack-ia {
-  grid-column: 1/-1;
-  border-color: var(--ac);
-  background: linear-gradient(180deg,var(--glow),var(--card));
+  grid-column: 1 / -1;
+  border-color: #4fb8cc;
+  background: linear-gradient(180deg, rgba(79, 184, 204, 0.05), rgba(255, 255, 255, 0.03));
 }
 
 .stack-ia h3 {
-  font-size: 1rem;
+  font-size: 19px;
 }
 
 .stack-ia .stack-ia-grupos {
   display: grid;
-  gap: 1.6rem;
-  grid-template-columns: repeat(auto-fit,minmax(18rem,1fr));
+  gap: 30px;
+  grid-template-columns: repeat(auto-fit, minmax(341px, 1fr));
 }
 
 .stack-ia h4 {
-  margin: 0 0 .6rem;
-  font: 500 .7rem "JetBrains Mono";
-  letter-spacing: .12em;
+  margin: 0 0 11px;
+  font: 500 13px "JetBrains Mono";
+  letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--mut);
+  color: #8f979f;
 }
 
 .stack-ia .etiquetas span {
-  border-color: var(--line);
-  font-size: .8rem;
+  border-color: rgba(79, 184, 204, 0.22);
+  font-size: 15px;
 }
 
 /* ===== Cards de projeto (integrações, automação, apps) ===== */
@@ -376,64 +367,64 @@ h2 {
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  transition: .2s;
+  transition: 0.2s;
 }
 
 .projeto:hover {
   transform: translateY(-4px);
-  box-shadow: 0 0 0 1px var(--ac);
+  box-shadow: 0 0 0 1px #4fb8cc;
 }
 
 .projeto-imagem {
-  background: #00000040;
-  border-bottom: 1px solid var(--line);
-  padding: 1rem;
+  background: rgba(0, 0, 0, 0.25);
+  border-bottom: 1px solid rgba(79, 184, 204, 0.22);
+  padding: 19px;
 }
 
 .projeto-imagem svg {
-  max-height: 11rem;
+  max-height: 208px;
 }
 
 .projeto-corpo {
-  padding: 1.4rem;
+  padding: 26px;
   display: flex;
   flex-direction: column;
-  gap: .8rem;
+  gap: 15px;
   flex: 1;
 }
 
 .projeto-corpo h3 {
   margin: 0;
-  font-size: 1.5rem;
-  letter-spacing: -.02em;
+  font-size: 28px;
+  letter-spacing: -0.02em;
 }
 
 .projeto-corpo .rotulo-campo {
-  font: 500 .68rem "JetBrains Mono";
-  color: var(--ac);
-  letter-spacing: .12em;
+  font: 500 13px "JetBrains Mono";
+  color: #4fb8cc;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   margin: 0;
 }
 
 .projeto-corpo p {
   margin: 0;
-  color: var(--mut);
-  font-size: .95rem;
+  color: #8f979f;
+  font-size: 18px;
 }
 
 .projeto-corpo .projeto-numero {
-  font-size: 1.6rem;
+  font-size: 30px;
   font-weight: 700;
-  color: var(--ac);
-  letter-spacing: -.03em;
+  color: #4fb8cc;
+  letter-spacing: -0.03em;
 }
 
 .projeto-corpo .projeto-numero small {
-  font: .78rem "JetBrains Mono";
-  color: var(--mut);
+  font: 15px "JetBrains Mono";
+  color: #8f979f;
   font-weight: 400;
-  margin-left: .4rem;
+  margin-left: 8px;
 }
 
 .projeto-corpo .projeto-rodape {
@@ -441,41 +432,41 @@ h2 {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: .8rem;
+  gap: 15px;
   flex-wrap: wrap;
 }
 
 .projeto-corpo .projeto-rodape a,
 .projeto-corpo .projeto-rodape i {
-  font: .78rem "JetBrains Mono";
-  color: var(--ac);
+  font: 15px "JetBrains Mono";
+  color: #4fb8cc;
   font-style: normal;
   text-decoration: none;
 }
 
 /* ===== Cores usadas dentro dos SVGs ilustrativos ===== */
 .svg-fundo {
-  fill: #ffffff0d;
-  stroke: var(--bd);
+  fill: rgba(255, 255, 255, 0.05);
+  stroke: rgba(255, 255, 255, 0.1);
 }
 
 .svg-destaque {
-  fill: var(--ac);
+  fill: #4fb8cc;
 }
 
 .svg-linha {
-  stroke: var(--ac);
+  stroke: #4fb8cc;
   fill: none;
   stroke-width: 2;
 }
 
 .svg-texto {
-  fill: var(--mut);
+  fill: #8f979f;
   font: 9px "JetBrains Mono";
 }
 
 .svg-valor {
-  fill: var(--fg);
+  fill: #e8eaed;
   font: 600 11px "JetBrains Mono";
 }
 
@@ -483,23 +474,23 @@ h2 {
 .hero-direita {
   display: flex;
   flex-direction: column;
-  gap: 2rem;
+  gap: 38px;
 }
 
 .identidade {
   display: flex;
   align-items: center;
   justify-content: flex-end;
-  gap: 1.4rem;
+  gap: 26px;
 }
 
 .foto {
-  width: clamp(4.5rem,6vw,6.5rem);
+  width: clamp(200px, 6vw, 123px);
   height: auto;
   aspect-ratio: 1;
   object-fit: cover;
-  border-radius: 1.2rem;
-  border: 1px solid var(--line);
+  border-radius: 200px;
+  border: 1px solid rgba(79, 184, 204, 0.22);
   box-shadow: none;
   flex: none;
 }
@@ -507,13 +498,13 @@ h2 {
 .identidade .rotulo {
   white-space: nowrap;
   font-size: medium;
-  letter-spacing: .1em;
+  letter-spacing: 0.1em;
   text-align: right;
 }
 
-@media(max-width:700px) {
+@media (max-width:700px) {
   .identidade .rotulo {
-    letter-spacing: .04em;
+    letter-spacing: 0.04em;
   }
 }
 
@@ -523,15 +514,15 @@ nav a {
 }
 
 nav a:hover {
-  color: var(--ac);
+  color: #4fb8cc;
 }
 
 /* ===== Rodapé ===== */
 footer {
-  padding: 3rem 0 5rem;
-  color: var(--mut);
-  border-top: 1px solid var(--bd);
-  font: .85rem "JetBrains Mono";
+  padding: 57px 0 95px;
+  color: #8f979f;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font: 16px "JetBrains Mono";
 }
 
 /* ===== Acabamento dos SVGs ilustrativos ===== */
@@ -560,15 +551,15 @@ footer {
 }
 
 .opacidade-60 {
-  opacity: .6;
+  opacity: 0.6;
 }
 
 .opacidade-70 {
-  opacity: .7;
+  opacity: 0.7;
 }
 
 .opacidade-80 {
-  opacity: .8;
+  opacity: 0.8;
 }
 
 .svg-texto-botao {
@@ -578,12 +569,85 @@ footer {
 
 .svg-anel-fundo {
   fill: none;
-  stroke: #ffffff18;
+  stroke: rgba(255, 255, 255, 0.09);
   stroke-width: 8;
 }
 
 .svg-anel-valor {
   fill: none;
-  stroke: var(--ac);
+  stroke: #4fb8cc;
   stroke-width: 8;
+}
+
+/* ===== Celular ===== */
+@media (max-width: 700px) {
+  body {
+    font-size: 16px;
+  }
+
+  .container {
+    padding: 0 24px;
+  }
+
+  .fluxo-desktop {
+    display: none;
+  }
+
+  .fluxo-mobile {
+    display: block;
+  }
+
+  nav {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+    padding: 40px 0 56px;
+  }
+
+  .identidade {
+    justify-content: space-between;
+  }
+
+  .identidade .rotulo {
+    white-space: normal;
+    text-align: left;
+  }
+
+  .foto {
+    width: 120px;
+  }
+
+  h1 {
+    font-size: 45px;
+  }
+
+  h2 {
+    font-size: 16px;
+  }
+
+  .secao {
+    padding: 48px 0;
+  }
+
+  .grade,
+  .numeros,
+  .stack-ia .stack-ia-grupos {
+    grid-template-columns: 1fr;
+  }
+
+  .cargo {
+    padding: 18px 20px;
+  }
+
+  .cargo h3 {
+    font-size: 18px;
+  }
+
+  .projeto-corpo h3 {
+    font-size: 24px;
+  }
 }
