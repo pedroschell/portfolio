@@ -537,5 +537,18 @@
       </section>
       <footer>pedrohenrique.schell@gmail.com · github.com/pedroschell · linkedin.com/in/pedro-henrique-schell</footer>
     </div>
+    <a class="topo" href="#" aria-label="Voltar ao topo">
+      <svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+    </a>
+    <script>
+      var botaoTopo = document.querySelector(".topo");
+      window.addEventListener("scroll", function () {
+        if (window.scrollY > 600) {
+          botaoTopo.classList.add("visivel");
+        } else {
+          botaoTopo.classList.remove("visivel");
+        }
+      });
+    </script>
   </body>
 </html>

@@ -574,6 +574,47 @@ nav a:hover {
   }
 }
 
+/* ===== Botão voltar ao topo ===== */
+.topo {
+  position: fixed;
+  right: 28px;
+  bottom: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #0a0b0d;
+  border: 1px solid rgba(79, 184, 204, 0.22);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s, border-color 0.2s;
+}
+
+.topo.visivel {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.topo:hover {
+  border-color: #4fb8cc;
+}
+
+.topo svg {
+  width: 26px;
+  height: 26px;
+  fill: none;
+  stroke: #e8eaed;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.topo:hover svg {
+  stroke: #4fb8cc;
+}
+
 /* ===== Rodapé ===== */
 footer {
   padding: 57px 0 95px;
