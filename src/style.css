@@ -523,39 +523,55 @@ nav a:hover {
   color: #4fb8cc;
 }
 
-.agentes-lista {
+.agentes-grade {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 19px;
+}
+
+.agente-card {
   display: flex;
   flex-direction: column;
-  gap: 18px;
-}
-
-.agente-linha {
-  display: grid;
-  grid-template-columns: 240px 100px 1fr;
-  gap: 24px;
-  align-items: baseline;
-  padding-top: 18px;
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
-}
-
-.agente-linha a {
-  font: 500 16px "JetBrains Mono";
-  color: #4fb8cc;
+  padding: 22px;
+  color: inherit;
   text-decoration: none;
+  transition: 0.2s;
 }
 
-.agente-linha a:hover {
-  text-decoration: underline;
+.agente-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 0 1px #4fb8cc;
 }
 
 .agente-tipo {
-  font: 14px "JetBrains Mono";
+  font: 13px "JetBrains Mono";
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
   color: #8f979f;
 }
 
-.agente-linha p {
-  margin: 0;
-  font-size: 18px;
+.agente-card h3 {
+  margin: 8px 0 10px;
+  font: 500 18px "JetBrains Mono";
+  color: #4fb8cc;
+}
+
+.agente-card p {
+  margin: 0 0 18px;
+  font-size: 16px;
+  color: #8f979f;
+}
+
+.agente-link {
+  margin-top: auto;
+  font: 14px "JetBrains Mono";
+  color: #4fb8cc;
+}
+
+@media (max-width: 1100px) {
+  .agentes-grade {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 /* ===== Rodapé ===== */
@@ -716,13 +732,8 @@ footer {
     font-size: 16px;
   }
 
-  .agente-linha {
+  .agentes-grade {
     grid-template-columns: 1fr;
-    gap: 4px;
-  }
-
-  .agente-linha p {
-    font-size: 16px;
   }
 
   .cargo {
