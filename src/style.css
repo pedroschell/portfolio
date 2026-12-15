@@ -108,6 +108,25 @@ h1 em {
   color: #e8eaed;
 }
 
+.botoes a.icone {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  padding: 0;
+}
+
+.botoes a.icone svg {
+  width: 24px;
+  height: 24px;
+  fill: #e8eaed;
+}
+
+.botoes a.icone:hover svg {
+  fill: #4fb8cc;
+}
+
 .botoes a.primario {
   background: #4fb8cc;
   color: #0a0b0d;
@@ -599,7 +618,20 @@ footer {
 
   nav {
     flex-direction: column;
-    gap: 12px;
+    gap: 14px;
+    padding: 24px 0;
+  }
+
+  .nav-links {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+    scrollbar-width: none;
+    mask-image: linear-gradient(to right, black 88%, transparent);
+  }
+
+  .nav-links::-webkit-scrollbar {
+    display: none;
   }
 
   .hero {
