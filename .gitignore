@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+.env.*
+.DS_Store
+
+# Configuracao de agente e de ferramenta de IA: nunca entra em commit.
+.claude/
+AGENTS.md
+CLAUDE.md
+.cursor/
+.cursorrules
+.github/copilot-instructions.md
