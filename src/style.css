@@ -341,16 +341,6 @@ h2 {
   grid-template-columns: repeat(auto-fit, minmax(454px, 1fr));
 }
 
-.cartao-stack {
-  padding: 26px;
-}
-
-.cartao-stack h3 {
-  margin: 0 0 15px;
-  font: 500 16px "JetBrains Mono";
-  color: #4fb8cc;
-}
-
 .etiquetas {
   display: flex;
   flex-wrap: wrap;
@@ -364,33 +354,27 @@ h2 {
   padding: 2px 10px;
 }
 
-.stack-ia {
-  grid-column: 1 / -1;
-  border-color: #4fb8cc;
-  background: linear-gradient(180deg, rgba(79, 184, 204, 0.05), rgba(255, 255, 255, 0.03));
+.stack-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
 }
 
-.stack-ia h3 {
-  font-size: 19px;
-}
-
-.stack-ia .stack-ia-grupos {
+.stack-linha {
   display: grid;
-  gap: 30px;
-  grid-template-columns: repeat(auto-fit, minmax(341px, 1fr));
+  grid-template-columns: 190px 1fr;
+  gap: 24px;
+  align-items: baseline;
 }
 
-.stack-ia h4 {
-  margin: 0 0 11px;
-  font: 500 13px "JetBrains Mono";
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+.stack-rotulo {
+  font: 14px "JetBrains Mono";
   color: #8f979f;
 }
 
-.stack-ia .etiquetas span {
-  border-color: rgba(79, 184, 204, 0.22);
-  font-size: 15px;
+.stack-linha p {
+  margin: 0;
+  font-size: 18px;
 }
 
 /* ===== Cards de projeto (integrações, automação, apps) ===== */
@@ -673,9 +657,17 @@ footer {
   }
 
   .grade,
-  .numeros,
-  .stack-ia .stack-ia-grupos {
+  .numeros {
     grid-template-columns: 1fr;
+  }
+
+  .stack-linha {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .stack-linha p {
+    font-size: 16px;
   }
 
   .cargo {
