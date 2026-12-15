@@ -15,7 +15,7 @@
       <nav>
         <span><b>●</b> pedro schell</span>
         <span class="nav-links">
-          <a href="#carreira">carreira</a><a href="#stack">stack</a><a href="#sistemas">sistemas</a><a href="#ia">ia</a><a href="#apps">apps</a><a href="#agentes">agentes</a><a href="#contato">contato</a>
+          <a href="#carreira">carreira</a><a href="#stack">stack</a><a href="#sistemas">sistemas</a><a href="#ia">ia e agentes</a><a href="#apps">apps</a><a href="#contato">contato</a>
         </span>
         <span class="nav-acoes">EN</span>
       </nav>
@@ -335,7 +335,7 @@
         </div>
       </section>
       <section class="secao" id="ia">
-        <h2>/ ia</h2>
+        <h2>/ ia e agentes</h2>
         <p class="subtitulo">Pipelines em que o LLM faz uma parte do trabalho e o resto do sistema garante que ele seja confiável.</p>
         <div class="grade">
           <article class="cartao projeto">
@@ -400,6 +400,29 @@
               </div>
             </div>
           </article>
+        </div>
+        <h3 class="agentes-titulo">Agentes e skills open source, para o Claude Code</h3>
+        <div class="agentes-lista">
+          <div class="agente-linha">
+            <a href="https://github.com/pedroschell/orchestrator" target="_blank" rel="noopener noreferrer">orchestrator →</a>
+            <span class="agente-tipo">subagente</span>
+            <p>Planeja antes de qualquer código: aponta riscos, sugere especialistas e stack, define a ordem de execução. Só lê, nunca altera nada.</p>
+          </div>
+          <div class="agente-linha">
+            <a href="https://github.com/pedroschell/delivery-reviewer" target="_blank" rel="noopener noreferrer">delivery-reviewer →</a>
+            <span class="agente-tipo">subagente</span>
+            <p>Lê os arquivos alterados com um olhar de fora e devolve nota de 0 a 10, problemas e próximo passo.</p>
+          </div>
+          <div class="agente-linha">
+            <a href="https://github.com/pedroschell/meta-market-radar" target="_blank" rel="noopener noreferrer">meta-market-radar →</a>
+            <span class="agente-tipo">skill</span>
+            <p>Mostra quem anuncia num nicho, quantos anúncios, há quanto tempo e qual criativo, sem chave de API.</p>
+          </div>
+          <div class="agente-linha">
+            <a href="https://github.com/pedroschell/paid-media-report" target="_blank" rel="noopener noreferrer">paid-media-report →</a>
+            <span class="agente-tipo">skill</span>
+            <p>Separa percepção de dado verificável: toda afirmação externa tem fonte e a queixa do cliente é quantificada antes de virar plano.</p>
+          </div>
         </div>
       </section>
       <section class="secao" id="apps">
@@ -493,79 +516,6 @@
                 <span>Playwright</span>
               </div>
               <div class="projeto-rodape"><i>repositório privado</i></div>
-            </div>
-          </article>
-        </div>
-      </section>
-      <section class="secao" id="agentes">
-        <h2>/ agentes</h2>
-        <p class="subtitulo">Código aberto, para o Claude Code. Cada uma resolve um ponto onde o trabalho com agente costuma falhar.</p>
-        <div class="grade">
-          <article class="cartao projeto">
-            <div class="projeto-corpo">
-              <p class="rotulo-campo">subagente</p>
-              <h3>orchestrator</h3>
-              <p class="rotulo-campo">A dor</p>
-              <p>Em projeto grande, o erro mais caro é começar a implementar pelo lado errado.</p>
-              <p class="rotulo-campo">O que resolve</p>
-              <p>Planeja antes de qualquer código: aponta riscos, sugere especialistas e stack, define a ordem de execução. Só lê, nunca altera nada.</p>
-              <div class="projeto-rodape">
-                <a href="https://github.com/pedroschell/orchestrator" target="_blank" rel="noopener noreferrer">github.com/pedroschell/orchestrator →</a>
-              </div>
-            </div>
-          </article>
-          <article class="cartao projeto">
-            <div class="projeto-corpo">
-              <p class="rotulo-campo">subagente</p>
-              <h3>delivery-reviewer</h3>
-              <p class="rotulo-campo">A dor</p>
-              <p>Depois de uma feature longa, ninguém lembra o que mudou nem se ficou bom.</p>
-              <p class="rotulo-campo">O que resolve</p>
-              <p>Lê os arquivos alterados com um olhar de fora e devolve sempre o mesmo formato: nota de 0 a 10, problemas e próximo passo, em cerca de 300 palavras.</p>
-              <div class="projeto-rodape">
-                <a href="https://github.com/pedroschell/delivery-reviewer" target="_blank" rel="noopener noreferrer">github.com/pedroschell/delivery-reviewer →</a>
-              </div>
-            </div>
-          </article>
-          <article class="cartao projeto">
-            <div class="projeto-corpo">
-              <p class="rotulo-campo">skill</p>
-              <h3>meta-market-radar</h3>
-              <p class="rotulo-campo">A dor</p>
-              <p>A Biblioteca de Anúncios da Meta é o único lugar público com o investimento real da concorrência, mas é uma página difícil de extrair.</p>
-              <p class="rotulo-campo">O que resolve</p>
-              <p>Mostra quem anuncia num nicho, quantos anúncios, há quanto tempo e qual criativo, sem chave de API e gastando poucas centenas de tokens.</p>
-              <div class="projeto-rodape">
-                <a href="https://github.com/pedroschell/meta-market-radar" target="_blank" rel="noopener noreferrer">github.com/pedroschell/meta-market-radar →</a>
-              </div>
-            </div>
-          </article>
-          <article class="cartao projeto">
-            <div class="projeto-corpo">
-              <p class="rotulo-campo">skill</p>
-              <h3>paid-media-report</h3>
-              <p class="rotulo-campo">A dor</p>
-              <p>Quando o resultado cai, o cliente questiona a conta, e um número inventado destrói a confiança de uma vez.</p>
-              <p class="rotulo-campo">O que resolve</p>
-              <p>Separa percepção de dado verificável: toda afirmação externa tem fonte e a queixa do cliente é quantificada antes de virar plano.</p>
-              <div class="projeto-rodape">
-                <a href="https://github.com/pedroschell/paid-media-report" target="_blank" rel="noopener noreferrer">github.com/pedroschell/paid-media-report →</a>
-              </div>
-            </div>
-          </article>
-          <article class="cartao projeto">
-            <div class="projeto-corpo">
-              <p class="rotulo-campo">integrações mcp</p>
-              <h3>Agentes ligados aos sistemas</h3>
-              <p class="rotulo-campo">No dia a dia</p>
-              <p>Conexão de agentes por MCP a plataformas de anúncio, CRM, Google Drive e ao navegador, para consulta de dado real e teste de interface em vez de suposição.</p>
-              <div class="etiquetas">
-                <span>Meta Ads</span>
-                <span>TikTok Ads</span>
-                <span>CRM</span>
-                <span>Drive</span>
-                <span>Playwright</span>
-              </div>
             </div>
           </article>
         </div>

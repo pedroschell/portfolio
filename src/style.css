@@ -516,6 +516,48 @@ nav a:hover {
   color: #4fb8cc;
 }
 
+/* ===== Agentes open source (dentro de ia e agentes) ===== */
+.agentes-titulo {
+  margin: 57px 0 19px;
+  font: 500 16px "JetBrains Mono";
+  color: #4fb8cc;
+}
+
+.agentes-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.agente-linha {
+  display: grid;
+  grid-template-columns: 240px 100px 1fr;
+  gap: 24px;
+  align-items: baseline;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.agente-linha a {
+  font: 500 16px "JetBrains Mono";
+  color: #4fb8cc;
+  text-decoration: none;
+}
+
+.agente-linha a:hover {
+  text-decoration: underline;
+}
+
+.agente-tipo {
+  font: 14px "JetBrains Mono";
+  color: #8f979f;
+}
+
+.agente-linha p {
+  margin: 0;
+  font-size: 18px;
+}
+
 /* ===== Rodapé ===== */
 footer {
   padding: 57px 0 95px;
@@ -671,6 +713,15 @@ footer {
   }
 
   .stack-linha p {
+    font-size: 16px;
+  }
+
+  .agente-linha {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .agente-linha p {
     font-size: 16px;
   }
 
