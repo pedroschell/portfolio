@@ -325,7 +325,12 @@ h2 {
 
 .cargo-empresa {
   color: #8f979f;
-  margin: 6px 0 19px;
+  margin: 6px 0 0;
+  font-size: 15px;
+}
+
+.cargo-det summary + * {
+  margin-top: 19px;
 }
 
 .cargo.estudos {
@@ -337,8 +342,18 @@ h2 {
   color: #b79cf2;
 }
 
-.cargo.estudos .cargo-empresa {
-  margin-bottom: 9px;
+.cargo.estudos .cargo-det summary + * {
+  margin-top: 9px;
+}
+
+.cargo-det summary {
+  display: block;
+  list-style: none;
+  pointer-events: none;
+}
+
+.cargo-det summary::-webkit-details-marker {
+  display: none;
 }
 
 .cargo-desc {
@@ -1056,6 +1071,31 @@ footer .rodape-licenca a:hover {
 
   .cargo h3 {
     font-size: 18px;
+  }
+
+  .cargo-det summary {
+    position: relative;
+    padding-right: 32px;
+    pointer-events: auto;
+    cursor: pointer;
+  }
+
+  .cargo-det summary::after {
+    content: "+";
+    position: absolute;
+    top: 0;
+    right: 0;
+    font: 22px/1 "JetBrains Mono";
+    color: #4fb8cc;
+    transition: transform 0.32s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .cargo-det.expandido summary::after {
+    transform: rotate(45deg);
+  }
+
+  .cargo-det.animando {
+    overflow: hidden;
   }
 
   .projeto-corpo h3 {
