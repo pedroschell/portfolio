@@ -116,6 +116,10 @@ h1 {
   margin: 11px 0 26px;
 }
 
+.so-mobile {
+  display: none;
+}
+
 h1 em {
   font-style: normal;
   color: #4fb8cc;
@@ -953,13 +957,24 @@ footer .rodape-licenca a:hover {
 
   .hero {
     grid-template-columns: minmax(0, 1fr);
-    gap: 40px;
-    padding: 40px 0 56px;
+    gap: 20px;
+    padding: 24px 0;
+    min-height: calc(100svh - 72px);
+    align-content: space-evenly;
+  }
+
+  .hero-descricao {
+    font-size: 18px;
+  }
+
+  .hero .botoes {
+    margin-top: 28px;
   }
 
   .hero .botoes {
     flex-wrap: nowrap;
     align-items: center;
+    justify-content: center;
     gap: 10px;
   }
 
@@ -980,6 +995,15 @@ footer .rodape-licenca a:hover {
 
   h1 {
     font-size: 45px;
+    margin: 0 0 18px;
+  }
+
+  .so-mobile {
+    display: inline;
+  }
+
+  .so-desktop {
+    display: none;
   }
 
   h2 {
