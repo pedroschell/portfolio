@@ -16,7 +16,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 90px;
+  scroll-padding-top: 5.625rem;
 }
 
 * {
@@ -27,14 +27,14 @@ body {
   margin: 0;
   background: radial-gradient(ellipse at 15% -10%, rgba(10, 42, 51, 0.1), transparent 50%), #0a0b0d;
   color: #e8eaed;
-  font: 19px/1.6 "Space Grotesk", sans-serif;
+  font: 1.1875rem/1.6 "Space Grotesk", sans-serif;
 }
 
 .container {
-  max-width: 2200px;
+  max-width: 137.5rem;
   margin: 0 auto;
   overflow-x: clip;
-  padding: 0 clamp(28px, 5vw, 132px);
+  padding: 0 clamp(1.75rem, 5vw, 8.25rem);
 }
 
 .mono {
@@ -46,10 +46,10 @@ nav {
   display: grid;
   grid-template-columns: auto 1fr auto;
   align-items: center;
-  gap: 24px;
-  padding: 30px 0;
+  gap: 1.5rem;
+  padding: 1.875rem 0;
   white-space: nowrap;
-  font: 15px "JetBrains Mono";
+  font: 0.9375rem "JetBrains Mono";
   color: #8f979f;
   position: sticky;
   top: 0;
@@ -76,7 +76,7 @@ nav b {
 .nav-links {
   display: flex;
   justify-content: center;
-  gap: 6px 22px;
+  gap: 0.375rem 1.375rem;
 }
 
 .nav-acoes {
@@ -90,33 +90,27 @@ nav b {
 /* ===== Hero: título, foto e fluxograma ===== */
 .hero {
   display: grid;
-  gap: 57px;
+  gap: 3.5625rem;
   align-items: center;
-  padding: 57px 0 76px;
-  min-height: calc(100svh - 76px);
-}
-
-@media (min-width:1000px) {
-  .hero {
-    grid-template-columns: 0.85fr 1.4fr;
-  }
+  padding: 3.5625rem 0 4.75rem;
+  min-height: calc(100svh - 4.75rem);
 }
 
 .rotulo {
-  font: 500 15px "JetBrains Mono";
+  font: 500 0.9375rem "JetBrains Mono";
   color: #4fb8cc;
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
 
 h1 {
-  font-size: clamp(53px, 5.2vw, 114px);
+  font-size: clamp(2.75rem, 1.2rem + 3.6vw, 6.875rem);
   line-height: 0.98;
   letter-spacing: -0.04em;
-  margin: 11px 0 26px;
+  margin: 0.6875rem 0 1.625rem;
 }
 
-.so-mobile {
+.so-desktop {
   display: none;
 }
 
@@ -127,21 +121,21 @@ h1 em {
 
 .hero-descricao {
   color: #8f979f;
-  max-width: 681px;
-  font-size: 21px;
+  max-width: 42.5rem;
+  font-size: clamp(1.125rem, 1rem + 0.4vw, 1.3125rem);
 }
 
 .botoes {
   display: flex;
   align-items: center;
-  gap: 15px;
-  margin-top: 38px;
+  gap: 0.9375rem;
+  margin-top: 2.375rem;
   flex-wrap: wrap;
 }
 
 .botoes a {
-  padding: 14px 26px;
-  border-radius: 999px;
+  padding: 0.875rem 1.625rem;
+  border-radius: 62.4375rem;
   text-decoration: none;
   font-weight: 500;
   border: 1px solid rgba(79, 184, 204, 0.22);
@@ -152,14 +146,14 @@ h1 em {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 56px;
-  height: 56px;
+  width: 3.5rem;
+  height: 3.5rem;
   padding: 0;
 }
 
 .botoes a.icone svg {
-  width: 24px;
-  height: 24px;
+  width: 1.5rem;
+  height: 1.5rem;
   fill: #e8eaed;
 }
 
@@ -189,19 +183,19 @@ h1 em {
 /* ===== Card base e fluxograma animado (SVG) ===== */
 .cartao {
   border: 1px solid rgba(79, 184, 204, 0.22);
-  border-radius: 23px;
+  border-radius: 1.4375rem;
   background: rgba(255, 255, 255, 0.03);
   box-shadow: none;
 }
 
 .cartao-fluxograma {
-  padding: 26px;
+  padding: 1.625rem;
 }
 
 .fluxograma-titulo {
-  font: 14px "JetBrains Mono";
+  font: 0.875rem "JetBrains Mono";
   color: #8f979f;
-  margin-bottom: 11px;
+  margin-bottom: 0.6875rem;
 }
 
 svg {
@@ -255,86 +249,86 @@ svg {
 
 /* ===== Seções e faixa de números ===== */
 h2 {
-  font: 500 clamp(19px, 1.3vw, 28px) "JetBrains Mono", monospace;
+  font: 500 clamp(1.1875rem, 1.3vw, 1.75rem) "JetBrains Mono", monospace;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: #e8eaed;
-  margin: 0 0 15px;
+  margin: 0 0 0.9375rem;
 }
 
 .secao {
-  padding: 66px 0;
+  padding: 4.125rem 0;
 }
 
 .subtitulo {
   color: #8f979f;
-  max-width: 832px;
-  margin: 0 0 38px;
+  max-width: 52rem;
+  margin: 0 0 2.375rem;
 }
 
 .numeros {
   display: grid;
-  gap: 19px;
-  grid-template-columns: repeat(auto-fit, minmax(284px, 1fr));
-  margin-bottom: 19px;
+  gap: 1.1875rem;
+  grid-template-columns: repeat(auto-fit, minmax(17.75rem, 1fr));
+  margin-bottom: 1.1875rem;
 }
 
 .numeros div {
-  padding: 21px 25px;
+  padding: 1.3125rem 1.5625rem;
 }
 
 .numeros b {
   color: #4fb8cc;
-  font: 700 clamp(28px, 2.2vw, 49px)/1.1 "Space Grotesk", sans-serif;
+  font: 700 clamp(1.75rem, 2.2vw, 3.0625rem)/1.1 "Space Grotesk", sans-serif;
   letter-spacing: -0.03em;
   display: block;
-  margin-bottom: 8px;
+  margin-bottom: 0.5rem;
 }
 
 .numeros span {
   color: #8f979f;
-  font-size: 18px;
+  font-size: 1.125rem;
 }
 
 /* ===== Experiência ===== */
 .linha-tempo {
   display: grid;
-  gap: 23px;
+  gap: 1.4375rem;
 }
 
 .cargo {
-  padding: 25px 30px;
+  padding: 1.5625rem 1.875rem;
 }
 
 .cargo-topo {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  gap: 8px 28px;
+  gap: 0.5rem 1.75rem;
 }
 
 .cargo h3 {
   margin: 0;
-  font: 600 22px "Space Grotesk", sans-serif;
+  font: 600 1.375rem "Space Grotesk", sans-serif;
 }
 
 .cargo-periodo {
-  font: 15px "JetBrains Mono";
+  font: 0.9375rem "JetBrains Mono";
   color: #4fb8cc;
 }
 
 .cargo-empresa {
   color: #8f979f;
-  margin: 6px 0 0;
-  font-size: 15px;
+  margin: 0.375rem 0 0;
+  font-size: 0.9375rem;
 }
 
 .cargo-det summary + * {
-  margin-top: 19px;
+  margin-top: 1.1875rem;
 }
 
 .cargo.estudos {
-  padding-block: 21px;
+  padding-block: 1.3125rem;
   border-left: 3px solid #b79cf2;
 }
 
@@ -343,7 +337,7 @@ h2 {
 }
 
 .cargo.estudos .cargo-det summary + * {
-  margin-top: 9px;
+  margin-top: 0.5625rem;
 }
 
 .cargo-det summary {
@@ -357,7 +351,7 @@ h2 {
 }
 
 .cargo-desc {
-  margin: 0 0 15px;
+  margin: 0 0 0.9375rem;
   color: #8f979f;
 }
 
@@ -367,11 +361,11 @@ h2 {
 
 .etiqueta {
   display: inline-block;
-  margin-right: 11px;
-  padding: 2px 10px;
+  margin-right: 0.6875rem;
+  padding: 0.125rem 0.625rem;
   border: 1px solid #4fb8cc;
-  border-radius: 999px;
-  font: 13px "JetBrains Mono";
+  border-radius: 62.4375rem;
+  font: 0.8125rem "JetBrains Mono";
   text-transform: uppercase;
   letter-spacing: 0.06em;
   color: #4fb8cc;
@@ -384,53 +378,53 @@ h2 {
 
 .cargo ul {
   margin: 0;
-  padding-left: 21px;
+  padding-left: 1.3125rem;
   display: grid;
-  gap: 10px;
+  gap: 0.625rem;
   color: #e8eaed;
 }
 
 /* ===== Grade de cards e seção /stack ===== */
 .grade {
   display: grid;
-  gap: 23px;
-  grid-template-columns: repeat(auto-fit, minmax(454px, 1fr));
+  gap: 1.4375rem;
+  grid-template-columns: repeat(auto-fit, minmax(28.375rem, 1fr));
 }
 
 .etiquetas {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 0.5rem;
 }
 
 .etiquetas span {
-  font: 14px "JetBrains Mono";
+  font: 0.875rem "JetBrains Mono";
   border: 1px solid rgba(79, 184, 204, 0.22);
-  border-radius: 9px;
-  padding: 2px 10px;
+  border-radius: 0.5625rem;
+  padding: 0.125rem 0.625rem;
 }
 
 .stack-lista {
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 1.125rem;
 }
 
 .stack-linha {
   display: grid;
-  grid-template-columns: 190px 1fr;
-  gap: 24px;
+  grid-template-columns: 11.875rem 1fr;
+  gap: 1.5rem;
   align-items: baseline;
 }
 
 .stack-rotulo {
-  font: 14px "JetBrains Mono";
+  font: 0.875rem "JetBrains Mono";
   color: #8f979f;
 }
 
 .stack-linha p {
   margin: 0;
-  font-size: 18px;
+  font-size: 1.125rem;
 }
 
 /* ===== Cards de projeto (integrações, automação, apps) ===== */
@@ -458,21 +452,21 @@ h2 {
 }
 
 .projeto-corpo {
-  padding: 26px;
+  padding: 1.625rem;
   display: flex;
   flex-direction: column;
-  gap: 15px;
+  gap: 0.9375rem;
   flex: 1;
 }
 
 .projeto-corpo h3 {
   margin: 0;
-  font-size: 28px;
+  font-size: 1.75rem;
   letter-spacing: -0.02em;
 }
 
 .projeto-corpo .rotulo-campo {
-  font: 500 13px "JetBrains Mono";
+  font: 500 0.8125rem "JetBrains Mono";
   color: #4fb8cc;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -482,21 +476,21 @@ h2 {
 .projeto-corpo p {
   margin: 0;
   color: #8f979f;
-  font-size: 18px;
+  font-size: 1.125rem;
 }
 
 .projeto-corpo .projeto-numero {
-  font-size: 30px;
+  font-size: 1.875rem;
   font-weight: 700;
   color: #4fb8cc;
   letter-spacing: -0.03em;
 }
 
 .projeto-corpo .projeto-numero small {
-  font: 15px "JetBrains Mono";
+  font: 0.9375rem "JetBrains Mono";
   color: #8f979f;
   font-weight: 400;
-  margin-left: 8px;
+  margin-left: 0.5rem;
 }
 
 .projeto-corpo .projeto-rodape {
@@ -504,13 +498,13 @@ h2 {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 15px;
+  gap: 0.9375rem;
   flex-wrap: wrap;
 }
 
 .projeto-corpo .projeto-rodape a,
 .projeto-corpo .projeto-rodape i {
-  font: 15px "JetBrains Mono";
+  font: 0.9375rem "JetBrains Mono";
   color: #4fb8cc;
   font-style: normal;
   text-decoration: none;
@@ -534,25 +528,25 @@ h2 {
 
 .svg-texto {
   fill: #8f979f;
-  font: 10px "JetBrains Mono";
+  font: 0.625rem "JetBrains Mono";
 }
 
 .svg-valor {
   fill: #e8eaed;
-  font: 600 12px "JetBrains Mono";
+  font: 600 0.75rem "JetBrains Mono";
 }
 
 /* ===== Hero: coluna da direita (fluxograma) ===== */
 .hero-direita {
   display: flex;
   flex-direction: column;
-  gap: 38px;
+  gap: 2.375rem;
 }
 
 .botoes .foto {
-  width: 72px;
-  height: 72px;
-  margin-left: 5px;
+  width: 4.5rem;
+  height: 4.5rem;
+  margin-left: 0.3rem;
   object-fit: cover;
   border-radius: 50%;
   border: 1px solid rgba(79, 184, 204, 0.22);
@@ -569,21 +563,21 @@ nav a:hover {
 
 /* ===== Agentes open source (dentro de ia e agentes) ===== */
 .agentes-titulo {
-  margin: 57px 0 19px;
-  font: 500 16px "JetBrains Mono";
+  margin: 3.5625rem 0 1.1875rem;
+  font: 500 1rem "JetBrains Mono";
   color: #4fb8cc;
 }
 
 .agentes-grade {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 19px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14.375rem), 1fr));
+  gap: 1.1875rem;
 }
 
 .agente-card {
   display: flex;
   flex-direction: column;
-  padding: 22px;
+  padding: 1.375rem;
   color: inherit;
   text-decoration: none;
   transition: 0.2s;
@@ -595,34 +589,28 @@ nav a:hover {
 }
 
 .agente-tipo {
-  font: 13px "JetBrains Mono";
+  font: 0.8125rem "JetBrains Mono";
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: #8f979f;
 }
 
 .agente-card h3 {
-  margin: 8px 0 10px;
-  font: 500 18px "JetBrains Mono";
+  margin: 0.5rem 0 0.625rem;
+  font: 500 1.125rem "JetBrains Mono";
   color: #4fb8cc;
 }
 
 .agente-card p {
-  margin: 0 0 18px;
-  font-size: 16px;
+  margin: 0 0 1.125rem;
+  font-size: 1rem;
   color: #8f979f;
 }
 
 .agente-link {
   margin-top: auto;
-  font: 14px "JetBrains Mono";
+  font: 0.875rem "JetBrains Mono";
   color: #4fb8cc;
-}
-
-@media (max-width: 1100px) {
-  .agentes-grade {
-    grid-template-columns: repeat(2, 1fr);
-  }
 }
 
 /* ===== Logo do GitHub ao lado dos links de repositório ===== */
@@ -636,9 +624,9 @@ nav a:hover {
 .agente-link::before {
   content: "";
   flex: none;
-  width: 17px;
-  height: 17px;
-  margin: 2px 9px 0 0;
+  width: 1.0625rem;
+  height: 1.0625rem;
+  margin: 0.125rem 0.5625rem 0 0;
   background: currentColor;
   -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12'/%3E%3C/svg%3E") center / contain no-repeat;
   mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12'/%3E%3C/svg%3E") center / contain no-repeat;
@@ -647,13 +635,13 @@ nav a:hover {
 /* ===== Botão voltar ao topo ===== */
 .topo {
   position: fixed;
-  right: 28px;
-  bottom: 28px;
+  right: 1.75rem;
+  bottom: 1.75rem;
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 60px;
-  height: 60px;
+  width: 3.75rem;
+  height: 3.75rem;
   border-radius: 50%;
   background: #0a0b0d;
   border: 1px solid rgba(79, 184, 204, 0.22);
@@ -672,8 +660,8 @@ nav a:hover {
 }
 
 .topo svg {
-  width: 26px;
-  height: 26px;
+  width: 1.625rem;
+  height: 1.625rem;
   fill: none;
   stroke: #e8eaed;
   stroke-width: 2;
@@ -689,8 +677,8 @@ nav a:hover {
 .contato-lista {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 15px;
-  max-width: 880px;
+  gap: 0.9375rem;
+  max-width: 55rem;
   margin: 0 auto;
 }
 
@@ -704,10 +692,10 @@ nav a:hover {
 .contato-item {
   display: flex;
   align-items: center;
-  gap: 18px;
-  padding: 18px 22px;
+  gap: 1.125rem;
+  padding: 1.125rem 1.375rem;
   border: 1px solid rgba(255, 255, 255, 0.1);
-  border-radius: 14px;
+  border-radius: 0.875rem;
   background: rgba(255, 255, 255, 0.03);
   color: #e8eaed;
   text-decoration: none;
@@ -723,15 +711,15 @@ nav a:hover {
   align-items: center;
   justify-content: center;
   flex: none;
-  width: 48px;
-  height: 48px;
+  width: 3rem;
+  height: 3rem;
   border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 50%;
 }
 
 .contato-icone svg {
-  width: 22px;
-  height: 22px;
+  width: 1.375rem;
+  height: 1.375rem;
   fill: #e8eaed;
 }
 
@@ -751,22 +739,22 @@ nav a:hover {
 }
 
 .contato-texto small {
-  font: 12px "JetBrains Mono";
+  font: 0.75rem "JetBrains Mono";
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: #8f979f;
 }
 
 .contato-texto b {
-  font-size: 17px;
+  font-size: 1.0625rem;
   font-weight: 600;
   overflow-wrap: anywhere;
 }
 
 .contato-seta {
   flex: none;
-  width: 20px;
-  height: 20px;
+  width: 1.25rem;
+  height: 1.25rem;
   fill: none;
   stroke: #8f979f;
   stroke-width: 2;
@@ -784,20 +772,20 @@ footer {
   justify-content: space-between;
   align-items: flex-end;
   flex-wrap: wrap;
-  gap: 24px;
-  padding: 57px 0 95px;
+  gap: 1.5rem;
+  padding: 3.5625rem 0 5.9375rem;
   color: #8f979f;
   border-top: 1px solid rgba(255, 255, 255, 0.1);
-  font: 15px "JetBrains Mono";
+  font: 0.9375rem "JetBrains Mono";
 }
 
 footer p {
-  margin: 0 0 6px;
+  margin: 0 0 0.375rem;
 }
 
 footer .rodape-licenca {
   margin: 0;
-  font-size: 14px;
+  font-size: 0.875rem;
 }
 
 footer .rodape-licenca a {
@@ -811,13 +799,13 @@ footer .rodape-licenca a:hover {
 
 .rodape-icones {
   display: flex;
-  gap: 22px;
-  margin-right: 80px;
+  gap: 1.375rem;
+  margin-right: 5rem;
 }
 
 .rodape-icones svg {
-  width: 26px;
-  height: 26px;
+  width: 1.625rem;
+  height: 1.625rem;
   fill: #8f979f;
 }
 
@@ -877,7 +865,7 @@ footer .rodape-licenca a:hover {
 
 .svg-texto-botao {
   fill: #0a0b0d;
-  font: 700 11px "JetBrains Mono";
+  font: 700 0.6875rem "JetBrains Mono";
 }
 
 .svg-anel-fundo {
@@ -892,14 +880,86 @@ footer .rodape-licenca a:hover {
   stroke-width: 10;
 }
 
-/* ===== Celular ===== */
-@media (max-width: 700px) {
+/* ===== Deitado: layout de desktop em escala =====
+   --u é a unidade do hero: 1rem no desktop de 90rem, diminui junto com a tela
+   (celular deitado) e cresce até 1.25rem. Tudo no hero é múltiplo de --u. */
+@media (orientation: landscape) and (width >= 30em) {
+  /* Tudo no site mede em rem: escalar a raiz escala a página inteira.
+     A raiz acompanha a largura e a altura da tela (9% + 1vw, no máximo 2,05vh),
+     entre 60% e 112,5% do tamanho padrão do navegador. */
+  :root {
+    font-size: clamp(60%, min(9% + 1vw, 2.05vh), 112.5%);
+    --u: 1rem;
+    scroll-padding-top: calc(5.6 * var(--u));
+  }
+
+  nav {
+    font-size: max(0.6875rem, 0.9375 * var(--u));
+    gap: calc(1.5 * var(--u));
+    padding: calc(1.875 * var(--u)) 0;
+  }
+
+  .nav-links {
+    gap: 0.375rem calc(1.375 * var(--u));
+  }
+
+  .hero {
+    min-height: calc(100svh - 5 * var(--u));
+    grid-template-columns: minmax(calc(28 * var(--u)), 0.85fr) 1.4fr;
+    gap: calc(3.5 * var(--u));
+    padding: calc(3.5 * var(--u)) 0 calc(4.75 * var(--u));
+  }
+
+  .so-desktop {
+    display: inline;
+  }
+
+  h1 {
+    font-size: calc(4.7 * var(--u));
+    margin: 0 0 calc(1.6 * var(--u));
+  }
+
+  .hero-descricao {
+    font-size: max(0.8125rem, 1.3125 * var(--u));
+  }
+
+  .hero .botoes {
+    flex-wrap: nowrap;
+    gap: calc(0.9375 * var(--u));
+    margin-top: calc(2.375 * var(--u));
+  }
+
+  .hero .botoes a {
+    padding: calc(0.875 * var(--u)) calc(1.625 * var(--u));
+    font-size: max(0.75rem, 1.0625 * var(--u));
+  }
+
+  .hero .botoes a.icone {
+    width: calc(3.5 * var(--u));
+    height: calc(3.5 * var(--u));
+    padding: 0;
+  }
+
+  .hero .botoes a.icone svg {
+    width: calc(1.5 * var(--u));
+    height: calc(1.5 * var(--u));
+  }
+
+  .hero .botoes .foto {
+    width: calc(4.5 * var(--u));
+    height: calc(4.5 * var(--u));
+    margin-left: calc(0.3 * var(--u));
+  }
+}
+
+/* ===== Em pé (celular e iPad) ou tela muito estreita: coluna única ===== */
+@media (orientation: portrait), (width < 30em) {
   body {
-    font-size: 16px;
+    font-size: 1rem;
   }
 
   .container {
-    padding: 0 24px;
+    padding: 0 1.5rem;
   }
 
   .fluxo-desktop {
@@ -912,9 +972,9 @@ footer .rodape-licenca a:hover {
 
   nav {
     grid-template-columns: 1fr auto;
-    gap: 14px;
+    gap: 0.875rem;
     white-space: normal;
-    padding: 16px 0;
+    padding: 1rem 0;
   }
 
   .nav-acoes {
@@ -922,25 +982,25 @@ footer .rodape-licenca a:hover {
     grid-column: 2;
     display: flex;
     align-items: center;
-    gap: 14px;
+    gap: 0.875rem;
   }
 
   .menu-botao {
     display: grid;
     place-items: center;
-    width: 40px;
-    height: 40px;
+    width: 2.5rem;
+    height: 2.5rem;
     padding: 0;
     border: 1px solid #23272c;
-    border-radius: 10px;
+    border-radius: 0.625rem;
     background: none;
     color: #e8eaed;
     cursor: pointer;
   }
 
   .menu-botao svg {
-    width: 20px;
-    height: 20px;
+    width: 1.25rem;
+    height: 1.25rem;
     fill: none;
     stroke: currentColor;
     stroke-width: 1.8;
@@ -961,9 +1021,9 @@ footer .rodape-licenca a:hover {
     grid-column: 1 / -1;
     display: none;
     flex-direction: column;
-    gap: 14px;
-    padding-top: 6px;
-    font-size: 17px;
+    gap: 0.875rem;
+    padding-top: 0.375rem;
+    font-size: 1.0625rem;
   }
 
   nav.aberto .nav-links {
@@ -972,61 +1032,67 @@ footer .rodape-licenca a:hover {
 
   .hero {
     grid-template-columns: minmax(0, 1fr);
-    gap: 20px;
-    padding: 24px 0;
-    min-height: calc(100svh - 72px);
-    align-content: space-evenly;
+    gap: 1.5rem;
+    padding: 1.5rem 0;
+    min-height: calc(100svh - 4.5rem);
+    align-content: center;
+  }
+
+  .hero h1,
+  .hero-descricao {
+    text-align: center;
   }
 
   .hero-descricao {
-    font-size: 18px;
+    max-width: 34rem;
+    text-wrap: balance;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .cartao-fluxograma {
+    width: 100%;
+    max-width: 30rem;
+    margin: 0 auto;
   }
 
   .hero .botoes {
-    margin-top: 28px;
+    margin-top: 1.5rem;
   }
 
   .hero .botoes {
     flex-wrap: nowrap;
     align-items: center;
     justify-content: center;
-    gap: 10px;
+    gap: 0.625rem;
   }
 
   .hero .botoes a.primario {
-    padding: 14px 22px;
+    padding: 0.875rem 1.375rem;
   }
 
   .hero .botoes a.icone {
-    width: 48px;
-    height: 48px;
+    width: 3rem;
+    height: 3rem;
   }
 
   .botoes .foto {
-    width: 64px;
-    height: 64px;
+    width: 4rem;
+    height: 4rem;
     margin-left: 0;
   }
 
   h1 {
-    font-size: 45px;
-    margin: 0 0 18px;
-  }
-
-  .so-mobile {
-    display: inline;
-  }
-
-  .so-desktop {
-    display: none;
+    font-size: clamp(2.25rem, 0.5rem + 9vw, 3.5rem);
+    margin: 0 0 1.125rem;
   }
 
   h2 {
-    font-size: 16px;
+    font-size: 1rem;
   }
 
   .secao {
-    padding: 48px 0;
+    padding: 3rem 0;
   }
 
   .grade,
@@ -1036,7 +1102,7 @@ footer .rodape-licenca a:hover {
 
   .stack-linha {
     grid-template-columns: 1fr;
-    gap: 4px;
+    gap: 0.25rem;
   }
 
   .contato-lista {
@@ -1044,38 +1110,34 @@ footer .rodape-licenca a:hover {
   }
 
   .contato-item {
-    padding: 14px;
-    gap: 12px;
+    padding: 0.875rem;
+    gap: 0.75rem;
   }
 
   .contato-icone {
-    width: 40px;
-    height: 40px;
+    width: 2.5rem;
+    height: 2.5rem;
   }
 
   .contato-texto b {
-    font-size: 14px;
+    font-size: 0.875rem;
   }
 
   .stack-linha p {
-    font-size: 16px;
-  }
-
-  .agentes-grade {
-    grid-template-columns: 1fr;
+    font-size: 1rem;
   }
 
   .cargo {
-    padding: 18px 20px;
+    padding: 1.125rem 1.25rem;
   }
 
   .cargo h3 {
-    font-size: 18px;
+    font-size: 1.125rem;
   }
 
   .cargo-det summary {
     position: relative;
-    padding-right: 32px;
+    padding-right: 2rem;
     pointer-events: auto;
     cursor: pointer;
   }
@@ -1085,7 +1147,7 @@ footer .rodape-licenca a:hover {
     position: absolute;
     top: 0;
     right: 0;
-    font: 22px/1 "JetBrains Mono";
+    font: 1.375rem/1 "JetBrains Mono";
     color: #4fb8cc;
     transition: transform 0.32s cubic-bezier(0.4, 0, 0.2, 1);
   }
@@ -1099,6 +1161,6 @@ footer .rodape-licenca a:hover {
   }
 
   .projeto-corpo h3 {
-    font-size: 24px;
+    font-size: 1.5rem;
   }
 }

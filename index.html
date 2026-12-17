@@ -15,7 +15,7 @@
       <nav>
         <span><b>●</b> pedro schell</span>
         <span class="nav-links" id="menu-links">
-          <a href="#carreira">carreira</a><a href="#stack">stack</a><a href="#sistemas">sistemas</a><a href="#ia">ia e agentes</a><a href="#apps">apps</a><a href="#contato">contato</a>
+          <a href="#homepage">início</a><a href="#carreira">carreira</a><a href="#stack">stack</a><a href="#sistemas">sistemas</a><a href="#ia">ia e agentes</a><a href="#apps">apps</a><a href="#contato">contato</a>
         </span>
         <span class="nav-acoes">
           EN
@@ -24,9 +24,9 @@
           </button>
         </span>
       </nav>
-      <section class="hero">
+      <section class="hero" id="homepage">
         <div>
-          <h1>Engenheiro <br class="so-mobile">de Software<br><em>Back-End<br class="so-desktop"> e IA.</em></h1>
+          <h1>Engenheiro <br>de Software<br><em>Back-End<br class="so-desktop"> e IA.</em></h1>
           <p class="hero-descricao">Mais de 5 anos de experiência hands-on em software e IA aplicada: construindo APIs, automações, sistemas multiagente e serviços para o dia a dia da operação.</p>
           <div class="botoes">
             <a class="primario" href="/curriculo-pedro-schell.pdf" target="_blank" rel="noopener noreferrer">Currículo</a>
@@ -327,9 +327,9 @@
             <div class="projeto-corpo">
               <h3>Central de Relatórios</h3>
               <p class="rotulo-campo">A dor</p>
-              <p>O relatório de cada cliente era montado à mão, planilha por planilha. Cada correção tinha que ser repetida em dezenas de cópias.</p>
+              <p>O relatório de cada cliente era montado à mão e vinculado à uma apresentação do Google Presentation. Com reuniões semanais, cada checkpoint precisava de um novo. Além de correções precisarem ser repetidas em dezenas de cópias. Isso tomava em média 2h da operação por relatório.</p>
               <p class="rotulo-campo">O que resolvi</p>
-              <p>Uma biblioteca versionada integra cinco plataformas de anúncio e o CRM. Cliente novo entra em produção no kickoff, só com configuração.</p>
+              <p>Uma biblioteca versionada integrada ao Meta Ads, Google Ads, TikTok Ads, LinkedIn Ads e Google Analytics + CRMs, capaz de gerar um novo relatório completo em alguns cliques. Cliente novo entra em produção no kickoff.</p>
               <div class="projeto-numero">44 h<small>devolvidas ao time por mês</small></div>
               <div class="etiquetas"><span>JavaScript</span><span>APIs</span><span>SQL</span></div>
               <div class="projeto-rodape"><i>sistema interno</i></div>
@@ -596,7 +596,7 @@
     </a>
     <script>
       var cargos = document.querySelectorAll(".cargo-det");
-      var telaPequena = window.matchMedia("(max-width: 700px)");
+      var telaPequena = window.matchMedia("(orientation: portrait), (width < 30em)");
       var menosMovimento = window.matchMedia("(prefers-reduced-motion: reduce)");
 
       function definirCargo(cargo, aberto) {
