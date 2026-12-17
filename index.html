@@ -14,10 +14,15 @@
     <div class="container">
       <nav>
         <span><b>●</b> pedro schell</span>
-        <span class="nav-links">
+        <span class="nav-links" id="menu-links">
           <a href="#carreira">carreira</a><a href="#stack">stack</a><a href="#sistemas">sistemas</a><a href="#ia">ia e agentes</a><a href="#apps">apps</a><a href="#contato">contato</a>
         </span>
-        <span class="nav-acoes">EN</span>
+        <span class="nav-acoes">
+          EN
+          <button class="menu-botao" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-links">
+            <svg viewBox="0 0 24 24"><path class="abrir" d="M4 7h16M4 12h16M4 17h16"/><path class="fechar" d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </span>
       </nav>
       <section class="hero">
         <div>
@@ -562,6 +567,31 @@
       <svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
     </a>
     <script>
+      var nav = document.querySelector("nav");
+      var botaoMenu = document.querySelector(".menu-botao");
+
+      function fecharMenu() {
+        nav.classList.remove("aberto");
+        botaoMenu.setAttribute("aria-expanded", "false");
+        botaoMenu.setAttribute("aria-label", "Abrir menu");
+      }
+
+      botaoMenu.addEventListener("click", function () {
+        var aberto = nav.classList.toggle("aberto");
+        botaoMenu.setAttribute("aria-expanded", String(aberto));
+        botaoMenu.setAttribute("aria-label", aberto ? "Fechar menu" : "Abrir menu");
+      });
+
+      document.querySelectorAll(".nav-links a").forEach(function (link) {
+        link.addEventListener("click", fecharMenu);
+      });
+
+      document.addEventListener("keydown", function (evento) {
+        if (evento.key === "Escape") {
+          fecharMenu();
+        }
+      });
+
       var botaoTopo = document.querySelector(".topo");
       window.addEventListener("scroll", function () {
         if (window.scrollY > 600) {

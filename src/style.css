@@ -16,6 +16,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 90px;
 }
 
 * {
@@ -32,6 +33,7 @@ body {
 .container {
   max-width: 2200px;
   margin: 0 auto;
+  overflow-x: clip;
   padding: 0 clamp(28px, 5vw, 132px);
 }
 
@@ -49,6 +51,22 @@ nav {
   white-space: nowrap;
   font: 15px "JetBrains Mono";
   color: #8f979f;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(10, 11, 13, 0.85);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 0 100vmax rgba(10, 11, 13, 0.85);
+  clip-path: inset(0 -100vmax);
+}
+
+nav::after {
+  content: "";
+  position: absolute;
+  left: calc(50% - 50vw);
+  width: 100vw;
+  bottom: 0;
+  border-bottom: 1px solid #23272c;
 }
 
 nav b {
@@ -56,11 +74,17 @@ nav b {
 }
 
 .nav-links {
-  text-align: center;
+  display: flex;
+  justify-content: center;
+  gap: 6px 22px;
 }
 
 .nav-acoes {
   justify-self: end;
+}
+
+.menu-botao {
+  display: none;
 }
 
 /* ===== Hero: título, foto e fluxograma ===== */
@@ -520,12 +544,6 @@ nav a {
   text-decoration: none;
 }
 
-.nav-links a + a::before {
-  content: "·";
-  margin: 0 0.6em;
-  color: #8f979f;
-}
-
 nav a:hover {
   color: #4fb8cc;
 }
@@ -877,25 +895,60 @@ footer .rodape-licenca a:hover {
     grid-template-columns: 1fr auto;
     gap: 14px;
     white-space: normal;
-    padding: 24px 0;
+    padding: 16px 0;
   }
 
   .nav-acoes {
     grid-row: 1;
     grid-column: 2;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .menu-botao {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border: 1px solid #23272c;
+    border-radius: 10px;
+    background: none;
+    color: #e8eaed;
+    cursor: pointer;
+  }
+
+  .menu-botao svg {
+    width: 20px;
+    height: 20px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+  }
+
+  .menu-botao .fechar,
+  nav.aberto .menu-botao .abrir {
+    display: none;
+  }
+
+  nav.aberto .menu-botao .fechar {
+    display: inline;
   }
 
   .nav-links {
     grid-row: 2;
     grid-column: 1 / -1;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px 18px;
-    white-space: normal;
+    display: none;
+    flex-direction: column;
+    gap: 14px;
+    padding-top: 6px;
+    font-size: 17px;
   }
 
-  .nav-links a + a::before {
-    content: none;
+  nav.aberto .nav-links {
+    display: flex;
   }
 
   .hero {
