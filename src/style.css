@@ -1164,3 +1164,40 @@ footer .rodape-licenca a:hover {
     font-size: 1.5rem;
   }
 }
+
+/* Apps: os três cartões lado a lado quando há largura */
+@media (orientation: landscape) and (width >= 64em) {
+  #apps .grade {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Apps: ícone ao lado do nome e do status */
+.app-topo {
+  display: flex;
+  align-items: center;
+  gap: 1.125rem;
+  margin-bottom: 0.25rem;
+}
+
+.app-topo img {
+  flex: none;
+  width: 5rem;
+  height: 5rem;
+  border-radius: 22.5%;
+}
+
+.app-topo .projeto-rodape {
+  margin-top: 0.25rem;
+}
+
+@media (orientation: portrait), (width < 30em) {
+  .app-topo {
+    gap: 0.875rem;
+  }
+
+  .app-topo img {
+    width: 4rem;
+    height: 4rem;
+  }
+}
