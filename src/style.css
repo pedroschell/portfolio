@@ -445,12 +445,6 @@ h2 {
   border-bottom: 1px solid rgba(79, 184, 204, 0.22);
 }
 
-.projeto-imagem svg {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-
 .projeto-corpo {
   padding: 1.625rem;
   display: flex;
@@ -508,32 +502,6 @@ h2 {
   color: #4fb8cc;
   font-style: normal;
   text-decoration: none;
-}
-
-/* ===== Cores usadas dentro dos SVGs ilustrativos ===== */
-.svg-fundo {
-  fill: rgba(255, 255, 255, 0.05);
-  stroke: rgba(255, 255, 255, 0.1);
-}
-
-.svg-destaque {
-  fill: #4fb8cc;
-}
-
-.svg-linha {
-  stroke: #4fb8cc;
-  fill: none;
-  stroke-width: 2;
-}
-
-.svg-texto {
-  fill: #8f979f;
-  font: 0.625rem "JetBrains Mono";
-}
-
-.svg-valor {
-  fill: #e8eaed;
-  font: 600 0.75rem "JetBrains Mono";
 }
 
 /* ===== Hero: coluna da direita (fluxograma) ===== */
@@ -824,60 +792,6 @@ footer .rodape-licenca a:hover {
 .rodape-icones a:hover .traco {
   fill: none;
   stroke: #4fb8cc;
-}
-
-/* ===== Acabamento dos SVGs ilustrativos ===== */
-.raio-5 {
-  rx: 5;
-}
-
-.raio-6 {
-  rx: 6;
-}
-
-.raio-8 {
-  rx: 8;
-}
-
-.raio-10 {
-  rx: 10;
-}
-
-.raio-11 {
-  rx: 11;
-}
-
-.raio-14 {
-  rx: 14;
-}
-
-.opacidade-60 {
-  opacity: 0.6;
-}
-
-.opacidade-70 {
-  opacity: 0.7;
-}
-
-.opacidade-80 {
-  opacity: 0.8;
-}
-
-.svg-texto-botao {
-  fill: #0a0b0d;
-  font: 700 0.6875rem "JetBrains Mono";
-}
-
-.svg-anel-fundo {
-  fill: none;
-  stroke: rgba(255, 255, 255, 0.09);
-  stroke-width: 10;
-}
-
-.svg-anel-valor {
-  fill: none;
-  stroke: #4fb8cc;
-  stroke-width: 10;
 }
 
 /* ===== Deitado: layout de desktop em escala =====
