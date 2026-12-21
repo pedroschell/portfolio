@@ -1165,6 +1165,13 @@ footer .rodape-licenca a:hover {
   }
 }
 
+/* Apps: os três cartões lado a lado quando há largura */
+@media (orientation: landscape) and (width >= 64em) {
+  #apps .grade {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
 /* Apps: ícone ao lado do nome e do status */
 .app-topo {
   display: flex;
