@@ -266,30 +266,6 @@ h2 {
   margin: 0 0 2.375rem;
 }
 
-.numeros {
-  display: grid;
-  gap: 1.1875rem;
-  grid-template-columns: repeat(auto-fit, minmax(17.75rem, 1fr));
-  margin-bottom: 1.1875rem;
-}
-
-.numeros div {
-  padding: 1.3125rem 1.5625rem;
-}
-
-.numeros b {
-  color: #4fb8cc;
-  font: 700 clamp(1.75rem, 2.2vw, 3.0625rem)/1.1 "Space Grotesk", sans-serif;
-  letter-spacing: -0.03em;
-  display: block;
-  margin-bottom: 0.5rem;
-}
-
-.numeros span {
-  color: #8f979f;
-  font-size: 1.125rem;
-}
-
 /* ===== Experiência ===== */
 .linha-tempo {
   display: grid;
@@ -1001,8 +977,7 @@ footer .rodape-licenca a:hover {
     padding: 3rem 0;
   }
 
-  .grade,
-  .numeros {
+  .grade {
     grid-template-columns: 1fr;
   }
 
