@@ -464,83 +464,46 @@
         <p class="subtitulo">Aplicações próprias, cada uma com um desafio técnico distinto de arquitetura, modelagem de dados e performance.</p>
         <div class="grade">
           <article class="cartao projeto">
-            <div class="projeto-imagem">
-              <svg viewBox="0 0 360 150">
-                <text class="svg-valor" x="18" y="28">Supino reto</text>
-                <text class="svg-texto" x="18" y="44">última vez · 70 kg × 10</text>
-                <text class="svg-texto" x="18" y="66">carga</text>
-                <text class="svg-texto" x="190" y="66">reps</text>
-                <rect class="svg-fundo raio-5" x="18" y="72" width="152" height="26"/>
-                <text class="svg-valor" x="28" y="90">72,5 kg</text>
-                <rect class="svg-fundo raio-5" x="190" y="72" width="152" height="26"/>
-                <text class="svg-valor" x="200" y="90">10</text>
-                <rect class="svg-destaque raio-11" x="18" y="108" width="324" height="26"/>
-                <text class="svg-texto-botao" x="180" y="125" text-anchor="middle">salvar</text>
-              </svg>
-            </div>
             <div class="projeto-corpo">
-              <h3>Lift Tracker</h3>
-              <p class="rotulo-campo">A dor</p>
-              <p>Os apps de treino são cheios de anúncio e param de funcionar sem sinal, justamente na academia.</p>
-              <p class="rotulo-campo">O que resolvi</p>
-              <p>O SQLite do celular é a fonte da verdade e o app nunca espera rede. Uma API em Java sincroniza com idempotência e sequência do servidor, e o histórico sobrevive à troca de celular.</p>
+              <div class="app-topo">
+                <img src="/logo-lift-tracker.svg" width="512" height="512" loading="lazy" decoding="async" alt="Logo do Lift Tracker">
+                <div>
+                  <h3>Lift Tracker</h3>
+                  <div class="projeto-rodape"><i>em desenvolvimento</i></div>
+                </div>
+              </div>
+              <p>App de treino que independe de internet, gravando cada série direto em um banco local com SQLite, então nunca espera a rede, nem na academia com sinal ruim. A sincronização com PostgreSQL, por uma API em Java com Spring Boot, está em desenvolvimento.</p>
               <div class="etiquetas">
                 <span>React Native</span>
                 <span>Java</span>
                 <span>PostgreSQL</span>
                 <span>Docker</span>
               </div>
-              <div class="projeto-rodape"><i>em desenvolvimento</i></div>
             </div>
           </article>
           <article class="cartao projeto">
-            <div class="projeto-imagem">
-              <svg viewBox="0 0 360 150">
-                <circle class="svg-anel-fundo" cx="76" cy="68" r="40"/>
-                <path class="svg-anel-valor" d="M76 28 A40 40 0 0 1 116 68"/>
-                <text class="svg-valor" x="76" y="73" text-anchor="middle">1.840</text>
-                <text class="svg-texto" x="76" y="132" text-anchor="middle">kcal</text>
-                <text class="svg-texto" x="168" y="48">proteína</text>
-                <rect class="svg-fundo" x="168" y="54" width="174" height="8"/>
-                <rect class="svg-destaque" x="168" y="54" width="112" height="8"/>
-                <text class="svg-texto" x="168" y="94">carboidrato</text>
-                <rect class="svg-fundo" x="168" y="100" width="174" height="8"/>
-                <rect class="svg-destaque" x="168" y="100" width="76" height="8"/>
-              </svg>
-            </div>
             <div class="projeto-corpo">
-              <h3>NutriApp</h3>
-              <p class="rotulo-campo">A dor</p>
-              <p>Acompanhar macronutrientes exige fazer conta a cada refeição, e quase ninguém mantém isso por muito tempo.</p>
-              <p class="rotulo-campo">O que resolvi</p>
-              <p>App de registro de refeições, cálculo de macros e relatórios de consumo. Trabalho de conclusão de curso na Unisinos.</p>
+              <div class="app-topo">
+                <img src="/logo-macro.svg" width="512" height="512" loading="lazy" decoding="async" alt="Logo do Macro">
+                <div>
+                  <h3>Macro</h3>
+                  <div class="projeto-rodape"><i>MVP do TCC</i></div>
+                </div>
+              </div>
+              <p>App de registro de refeições que calcula os macronutrientes e gera relatórios de consumo, para acabar com a conta manual a cada refeição. O MVP nasceu como NutriApp, meu trabalho de conclusão de curso na Unisinos, e hoje segue como Macro, em React Native com SQLite.</p>
               <div class="etiquetas"><span>React Native</span><span>SQLite</span></div>
-              <div class="projeto-rodape"><i>trabalho de conclusão de curso</i></div>
             </div>
           </article>
           <article class="cartao projeto">
-            <div class="projeto-imagem">
-              <svg viewBox="0 0 360 150">
-                <rect class="svg-fundo raio-6" x="18" y="18" width="96" height="114"/>
-                <text class="svg-texto" x="30" y="42">domain</text>
-                <text class="svg-texto" x="30" y="62">data</text>
-                <text class="svg-texto" x="30" y="82">services</text>
-                <text class="svg-texto" x="30" y="102">stores</text>
-                <text class="svg-texto" x="30" y="122">ui</text>
-                <path class="svg-linha" d="M104 118 V44"/>
-                <text class="svg-valor" x="342" y="28" text-anchor="end">offline</text>
-                <rect class="svg-destaque" x="148" y="96" width="30" height="34"/>
-                <rect class="svg-destaque opacidade-80" x="192" y="80" width="30" height="50"/>
-                <rect class="svg-destaque opacidade-60" x="236" y="66" width="30" height="64"/>
-                <rect class="svg-destaque" x="280" y="44" width="30" height="86"/>
-              </svg>
-            </div>
             <div class="projeto-corpo">
-              <h3>FinanceApp</h3>
-              <p class="rotulo-campo">A dor</p>
-              <p>Os apps de finanças pedem conta na nuvem e deixam de funcionar sem internet, com os dados do usuário em outro lugar.</p>
-              <p class="rotulo-campo">O que resolvi</p>
-              <p>Um PWA local-first: os dados ficam no navegador, em camadas com dependência em uma só direção e as regras de negócio isoladas de qualquer I/O.</p>
+              <div class="app-topo">
+                <img src="/logo-finance-control.svg" width="512" height="512" loading="lazy" decoding="async" alt="Logo do Finance Control">
+                <div>
+                  <h3>Finance Control</h3>
+                  <div class="projeto-rodape"><i>repositório privado</i></div>
+                </div>
+              </div>
+              <p>PWA de finanças pessoais que roda inteiro no navegador, sem conta nem servidor: os dados ficam no IndexedDB e o app abre sem internet. Lança receita, despesa, compra parcelada e fatura de cartão, com as regras de negócio isoladas de qualquer I/O em camadas de dependência unidirecional.</p>
               <div class="projeto-numero">111<small>módulos TypeScript, 25 suítes de teste</small></div>
               <div class="etiquetas">
                 <span>React</span>
@@ -549,7 +512,6 @@
                 <span>Vitest</span>
                 <span>Playwright</span>
               </div>
-              <div class="projeto-rodape"><i>repositório privado</i></div>
             </div>
           </article>
         </div>
