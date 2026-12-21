@@ -266,30 +266,6 @@ h2 {
   margin: 0 0 2.375rem;
 }
 
-.numeros {
-  display: grid;
-  gap: 1.1875rem;
-  grid-template-columns: repeat(auto-fit, minmax(17.75rem, 1fr));
-  margin-bottom: 1.1875rem;
-}
-
-.numeros div {
-  padding: 1.3125rem 1.5625rem;
-}
-
-.numeros b {
-  color: #4fb8cc;
-  font: 700 clamp(1.75rem, 2.2vw, 3.0625rem)/1.1 "Space Grotesk", sans-serif;
-  letter-spacing: -0.03em;
-  display: block;
-  margin-bottom: 0.5rem;
-}
-
-.numeros span {
-  color: #8f979f;
-  font-size: 1.125rem;
-}
-
 /* ===== Experiência ===== */
 .linha-tempo {
   display: grid;
@@ -457,14 +433,6 @@ h2 {
   margin: 0;
   font-size: 1.75rem;
   letter-spacing: -0.02em;
-}
-
-.projeto-corpo .rotulo-campo {
-  font: 500 0.8125rem "JetBrains Mono";
-  color: #4fb8cc;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  margin: 0;
 }
 
 .projeto-corpo p {
@@ -799,18 +767,18 @@ footer .rodape-licenca a:hover {
    (celular deitado) e cresce até 1.25rem. Tudo no hero é múltiplo de --u. */
 @media (orientation: landscape) and (width >= 30em) {
   /* Tudo no site mede em rem: escalar a raiz escala a página inteira.
-     A raiz acompanha a largura e a altura da tela (9% + 1vw, no máximo 2,05vh),
+     A raiz acompanha a largura e a altura da tela (9% + 1vw, no máximo 1,7vh),
      entre 60% e 112,5% do tamanho padrão do navegador. */
   :root {
-    font-size: clamp(60%, min(9% + 1vw, 2.05vh), 112.5%);
+    font-size: clamp(60%, min(9% + 1vw, 1.7vh), 112.5%);
     --u: 1rem;
-    scroll-padding-top: calc(5.6 * var(--u));
+    scroll-padding-top: calc(3.6 * var(--u));
   }
 
   nav {
     font-size: max(0.6875rem, 0.9375 * var(--u));
     gap: calc(1.5 * var(--u));
-    padding: calc(1.875 * var(--u)) 0;
+    padding: calc(0.875 * var(--u)) 0;
   }
 
   .nav-links {
@@ -818,7 +786,7 @@ footer .rodape-licenca a:hover {
   }
 
   .hero {
-    min-height: calc(100svh - 5 * var(--u));
+    min-height: calc(100svh - 3 * var(--u));
     grid-template-columns: minmax(calc(28 * var(--u)), 0.85fr) 1.4fr;
     gap: calc(3.5 * var(--u));
     padding: calc(3.5 * var(--u)) 0 calc(4.75 * var(--u));
@@ -1009,8 +977,7 @@ footer .rodape-licenca a:hover {
     padding: 3rem 0;
   }
 
-  .grade,
-  .numeros {
+  .grade {
     grid-template-columns: 1fr;
   }
 
@@ -1764,175 +1731,286 @@ footer .rodape-licenca a:hover {
   color: #7fd6a0;
 }
 
-@container (width < 480px) {
-  .previa {
-    --px: calc(100cqw / 326);
+@media (orientation: portrait), (width < 64em) {
+  @container (width < 480px) {
+    .previa {
+      --px: calc(100cqw / 326);
+    }
+
+    .previa-ata {
+      height: calc(var(--px) * 412);
+    }
+
+    .previa-ata .papel {
+      left: 7%;
+      top: calc(var(--px) * -34);
+      width: calc(var(--px) * 282);
+      padding: calc(var(--px) * 24) calc(var(--px) * 20) calc(var(--px) * 50);
+      font-size: calc(var(--px) * 14.5);
+    }
+
+    .previa-ata .tira {
+      padding: calc(var(--px) * 6) calc(var(--px) * 8);
+      font-size: calc(var(--px) * 14);
+      transform: translateZ(calc(var(--px) * 26)) translateX(calc(var(--px) * 6)) rotateZ(-2.5deg);
+    }
+
+    .previa-ata .tira.t2 {
+      font-size: calc(var(--px) * 13);
+      transform: translateZ(calc(var(--px) * 32)) translateX(0) rotateZ(1.5deg);
+    }
+
+    .previa-ata .recado {
+      left: calc(var(--px) * 14);
+      right: calc(var(--px) * 14);
+      bottom: calc(var(--px) * 14);
+      width: auto;
+      padding: calc(var(--px) * 13) calc(var(--px) * 14) calc(var(--px) * 14);
+      font-size: calc(var(--px) * 15);
+    }
+
+    .previa-estudo {
+      height: calc(var(--px) * 456);
+    }
+
+    .previa-estudo .chao {
+      width: calc(var(--px) * 540);
+      left: calc(var(--px) * -112);
+      top: calc(var(--px) * -28);
+    }
+
+    .previa-estudo .folha-rel {
+      left: calc(var(--px) * 14);
+      right: calc(var(--px) * 14);
+      bottom: calc(var(--px) * 14);
+      width: auto;
+      padding: calc(var(--px) * 13) calc(var(--px) * 15) calc(var(--px) * 11);
+    }
+
+    .previa-estudo .uf b {
+      font-size: calc(var(--px) * 16);
+    }
+
+    .previa-estudo .uf.sp b {
+      font-size: calc(var(--px) * 21);
+    }
+
+    .previa-estudo .uf span {
+      font-size: calc(var(--px) * 12);
+    }
+
+    .previa-central {
+      height: calc(var(--px) * 478);
+    }
+
+    .previa-central {
+      padding: calc(var(--px) * 14) calc(var(--px) * 13) 0;
+    }
+
+    .previa-central .pag-topo {
+      white-space: nowrap;
+    }
+
+    .previa-central .pag-topo b {
+      font-size: calc(var(--px) * 14);
+    }
+
+    .previa-central .pag-topo span {
+      font-size: calc(var(--px) * 12);
+    }
+
+    .previa-central .grandes {
+      grid-template-columns: 1fr 1fr;
+      gap: calc(var(--px) * 8);
+      margin: calc(var(--px) * 9) 0 calc(var(--px) * 8);
+    }
+
+    .previa-central .grandes .bloco {
+      padding: calc(var(--px) * 8) calc(var(--px) * 12) calc(var(--px) * 9);
+    }
+
+    .previa-central .grandes b {
+      font-size: calc(var(--px) * 21);
+    }
+
+    .previa-central .linha {
+      display: block;
+      height: auto;
+    }
+
+    .previa-central .canais {
+      display: none;
+    }
+
+    .previa-central .hist {
+      padding: calc(var(--px) * 11) calc(var(--px) * 10) calc(var(--px) * 9);
+    }
+
+    .previa-central .hist-topo {
+      display: block;
+    }
+
+    .previa-central .leg {
+      margin-top: calc(var(--px) * 3);
+    }
+
+    .previa-central .tabela {
+      grid-template-columns: repeat(6, 1fr);
+    }
+
+    .previa-central .rotulos {
+      display: none;
+    }
+
+    .previa-central .barras {
+      height: calc(var(--px) * 124);
+    }
+
+    .previa-central .barras i {
+      width: calc(var(--px) * 13);
+    }
+
+    .previa-central .barras em {
+      padding: 0 calc(var(--px) * 6);
+    }
+
+    .previa-fechamento {
+      height: calc(var(--px) * 456);
+    }
+
+    .previa-fechamento .quadro {
+      left: calc(var(--px) * -172);
+      width: calc(var(--px) * 492);
+      top: calc(var(--px) * 24);
+    }
+
+    .previa-fechamento .solto {
+      transform: translateZ(calc(var(--px) * 40)) translate(calc(var(--px) * 6), calc(var(--px) * 26)) rotate(4deg);
+    }
+
+    .previa-fechamento .tarefa b {
+      font-size: calc(var(--px) * 15);
+    }
+
+    .previa-fechamento .tarefa span {
+      font-size: calc(var(--px) * 13);
+    }
+
+    .previa-fechamento .console {
+      left: calc(var(--px) * 12);
+      right: calc(var(--px) * 12);
+      bottom: calc(var(--px) * 12);
+      padding: calc(var(--px) * 11) calc(var(--px) * 13);
+      font-size: calc(var(--px) * 12.5);
+    }
+  }
+}
+
+/* Deitado: título, subtítulo e cartões da seção cabem numa dobra */
+@media (orientation: landscape) and (width >= 64em) {
+  /* A largura do site acompanha a altura da tela: a prévia mantém a proporção 628 x 436
+     e sobra espaço para o título e o texto do cartão (30,5rem). */
+  .container {
+    --lado: clamp(1.75rem, 5vw, 8.25rem);
+    max-width: min(137.5rem, (100vh - 30.5rem) * 2.88 + 1.4375rem + 2 * var(--lado));
   }
 
-  .previa-ata {
-    height: calc(var(--px) * 412);
+  .secao {
+    padding: 2.75rem 0;
   }
 
-  .previa-ata .papel {
-    left: 7%;
-    top: calc(var(--px) * -34);
-    width: calc(var(--px) * 282);
-    padding: calc(var(--px) * 24) calc(var(--px) * 20) calc(var(--px) * 50);
-    font-size: calc(var(--px) * 14.5);
+  .subtitulo {
+    max-width: none;
+    margin-bottom: 1.5rem;
+    font-size: 1.0625rem;
   }
 
-  .previa-ata .tira {
-    padding: calc(var(--px) * 6) calc(var(--px) * 8);
-    font-size: calc(var(--px) * 14);
-    transform: translateZ(calc(var(--px) * 26)) translateX(calc(var(--px) * 6)) rotateZ(-2.5deg);
+  .projeto-imagem + .projeto-corpo {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-rows: auto 1fr auto;
+    align-items: center;
+    gap: 0.75rem 1rem;
+    padding: 1.25rem 1.625rem 1.375rem;
   }
 
-  .previa-ata .tira.t2 {
-    font-size: calc(var(--px) * 13);
-    transform: translateZ(calc(var(--px) * 32)) translateX(0) rotateZ(1.5deg);
+  .projeto-imagem + .projeto-corpo p {
+    grid-column: 1 / -1;
+    align-self: start;
   }
 
-  .previa-ata .recado {
-    left: calc(var(--px) * 14);
-    right: calc(var(--px) * 14);
-    bottom: calc(var(--px) * 14);
-    width: auto;
-    padding: calc(var(--px) * 13) calc(var(--px) * 14) calc(var(--px) * 14);
-    font-size: calc(var(--px) * 15);
+  .projeto-imagem + .projeto-corpo .projeto-rodape {
+    grid-area: 1 / 2;
+    justify-self: end;
+    margin: 0;
   }
 
-  .previa-estudo {
-    height: calc(var(--px) * 456);
+  .projeto-imagem + .projeto-corpo .etiquetas {
+    grid-area: 3 / 1 / auto / -1;
   }
 
-  .previa-estudo .chao {
-    width: calc(var(--px) * 540);
-    left: calc(var(--px) * -112);
-    top: calc(var(--px) * -28);
+  .projeto-imagem + .projeto-corpo .projeto-numero {
+    grid-area: 3 / 1;
+    margin: 0;
+    line-height: 1;
   }
 
-  .previa-estudo .folha-rel {
-    left: calc(var(--px) * 14);
-    right: calc(var(--px) * 14);
-    bottom: calc(var(--px) * 14);
-    width: auto;
-    padding: calc(var(--px) * 13) calc(var(--px) * 15) calc(var(--px) * 11);
+  .projeto-imagem + .projeto-corpo .projeto-numero + .etiquetas {
+    grid-area: 3 / 2;
   }
 
-  .previa-estudo .uf b {
-    font-size: calc(var(--px) * 16);
+  .projeto-imagem + .projeto-corpo p {
+    font-size: 1.0625rem;
   }
 
-  .previa-estudo .uf.sp b {
-    font-size: calc(var(--px) * 21);
+  /* Agentes e skills: quatro lado a lado, sob os cartões */
+  .agentes-titulo {
+    margin: 1.25rem 0 0.75rem;
+    line-height: 1.2;
   }
 
-  .previa-estudo .uf span {
-    font-size: calc(var(--px) * 12);
+  .agentes-grade {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.4375rem;
   }
 
-  .previa-central {
-    height: calc(var(--px) * 478);
+  .agente-card {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-rows: auto auto 1fr;
+    align-items: center;
+    padding: 0.875rem 1.125rem 1rem;
   }
 
-  .previa-central {
-    padding: calc(var(--px) * 14) calc(var(--px) * 13) 0;
+  .agente-card h3,
+  .agente-card p {
+    grid-column: 1 / -1;
   }
 
-  .previa-central .pag-topo {
-    white-space: nowrap;
+  .agente-card h3 {
+    margin: 0.25rem 0;
   }
 
-  .previa-central .pag-topo b {
-    font-size: calc(var(--px) * 14);
+  .agente-card p {
+    align-self: start;
+    margin: 0;
+    font-size: 0.9375rem;
+    line-height: 1.4;
   }
 
-  .previa-central .pag-topo span {
-    font-size: calc(var(--px) * 12);
+  .agente-link {
+    grid-area: 1 / 2;
+    margin: 0;
+  }
+}
+
+/* Monitor alto: a faixa de agentes entra na mesma dobra dos cartões, que reduzem a escala */
+@media (orientation: landscape) and (width >= 64em) and (height >= 68.75em) {
+  :root {
+    font-size: clamp(60%, min(9% + 1vw, 1.3vh), 112.5%);
   }
 
-  .previa-central .grandes {
-    grid-template-columns: 1fr 1fr;
-    gap: calc(var(--px) * 8);
-    margin: calc(var(--px) * 9) 0 calc(var(--px) * 8);
-  }
-
-  .previa-central .grandes .bloco {
-    padding: calc(var(--px) * 8) calc(var(--px) * 12) calc(var(--px) * 9);
-  }
-
-  .previa-central .grandes b {
-    font-size: calc(var(--px) * 21);
-  }
-
-  .previa-central .linha {
-    display: block;
-    height: auto;
-  }
-
-  .previa-central .canais {
-    display: none;
-  }
-
-  .previa-central .hist {
-    padding: calc(var(--px) * 11) calc(var(--px) * 10) calc(var(--px) * 9);
-  }
-
-  .previa-central .hist-topo {
-    display: block;
-  }
-
-  .previa-central .leg {
-    margin-top: calc(var(--px) * 3);
-  }
-
-  .previa-central .tabela {
-    grid-template-columns: repeat(6, 1fr);
-  }
-
-  .previa-central .rotulos {
-    display: none;
-  }
-
-  .previa-central .barras {
-    height: calc(var(--px) * 124);
-  }
-
-  .previa-central .barras i {
-    width: calc(var(--px) * 13);
-  }
-
-  .previa-central .barras em {
-    padding: 0 calc(var(--px) * 6);
-  }
-
-  .previa-fechamento {
-    height: calc(var(--px) * 456);
-  }
-
-  .previa-fechamento .quadro {
-    left: calc(var(--px) * -172);
-    width: calc(var(--px) * 492);
-    top: calc(var(--px) * 24);
-  }
-
-  .previa-fechamento .solto {
-    transform: translateZ(calc(var(--px) * 40)) translate(calc(var(--px) * 6), calc(var(--px) * 26)) rotate(4deg);
-  }
-
-  .previa-fechamento .tarefa b {
-    font-size: calc(var(--px) * 15);
-  }
-
-  .previa-fechamento .tarefa span {
-    font-size: calc(var(--px) * 13);
-  }
-
-  .previa-fechamento .console {
-    left: calc(var(--px) * 12);
-    right: calc(var(--px) * 12);
-    bottom: calc(var(--px) * 12);
-    padding: calc(var(--px) * 11) calc(var(--px) * 13);
-    font-size: calc(var(--px) * 12.5);
+  .container {
+    max-width: min(137.5rem, (100vh - 44.5rem) * 2.88 + 1.4375rem + 2 * var(--lado));
   }
 }
