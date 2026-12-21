@@ -9,6 +9,34 @@
     <link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/src/style.css">
+    <script>
+      // Idioma da visita: ?lang= no link, depois a última escolha, depois o idioma do navegador.
+      (function () {
+        var idioma = new URLSearchParams(location.search).get("lang");
+        if (idioma !== "pt" && idioma !== "en") {
+          try {
+            idioma = localStorage.getItem("idioma");
+          } catch (erro) {
+            idioma = null;
+          }
+        }
+        if (idioma !== "pt" && idioma !== "en") {
+          idioma = "en";
+          if (/^pt/i.test(navigator.language)) {
+            idioma = "pt";
+          }
+        }
+        if (idioma === "en") {
+          var raiz = document.documentElement;
+          raiz.lang = "en";
+          raiz.classList.add("traduzindo");
+          setTimeout(function () {
+            raiz.classList.remove("traduzindo");
+          }, 1500);
+        }
+      })();
+    </script>
+    <script type="module" src="/src/idioma.js"></script>
   </head>
   <body>
     <div class="container">
@@ -18,8 +46,8 @@
           <a href="#homepage">início</a><a href="#carreira">carreira</a><a href="#stack">stack</a><a href="#sistemas">sistemas</a><a href="#ia">ia e agentes</a><a href="#apps">apps</a><a href="#contato">contato</a>
         </span>
         <span class="nav-acoes">
-          EN
-          <button class="menu-botao" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-links">
+          <button class="idioma" type="button" aria-label="PT / EN: mudar para inglês"><span lang="pt-BR">PT</span><span lang="en">EN</span></button>
+          <button class="menu-botao" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu-links">
             <svg viewBox="0 0 24 24"><path class="abrir" d="M4 7h16M4 12h16M4 17h16"/><path class="fechar" d="M6 6l12 12M18 6L6 18"/></svg>
           </button>
         </span>
@@ -551,13 +579,11 @@
       function fecharMenu() {
         nav.classList.remove("aberto");
         botaoMenu.setAttribute("aria-expanded", "false");
-        botaoMenu.setAttribute("aria-label", "Abrir menu");
       }
 
       botaoMenu.addEventListener("click", function () {
         var aberto = nav.classList.toggle("aberto");
         botaoMenu.setAttribute("aria-expanded", String(aberto));
-        botaoMenu.setAttribute("aria-label", aberto ? "Fechar menu" : "Abrir menu");
       });
 
       document.querySelectorAll(".nav-links a").forEach(function (link) {
