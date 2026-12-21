@@ -1,0 +1,244 @@
+// Tradução do site: a chave é o texto em português exatamente como está no index.html.
+// Mudou o texto lá, mude a chave aqui. No npm run dev, texto com acento e sem chave vira aviso no console.
+export const en = {
+  // Aba e metadados
+  "Pedro Henrique Schell · Rio Grande do Sul - Brasil": "Pedro Henrique Schell · Rio Grande do Sul - Brazil",
+  "Engenheiro de software com mais de 5 anos de back-end em Java e Node.js. Integrações, automação com IA e apps.":
+    "Software engineer with 5+ years of back-end experience in Java and Node.js. Integrations, AI automation and apps.",
+
+  // Menu
+  "início": "home",
+  "carreira": "career",
+  "sistemas": "systems",
+  "ia e agentes": "ai & agents",
+  "contato": "contact",
+
+  // Abertura
+  "Engenheiro": "Software",
+  "de Software": "Engineer",
+  "e IA.": "& AI.",
+  "Mais de 5 anos de experiência hands-on em software e IA aplicada: construindo APIs, automações, sistemas multiagente e serviços para o dia a dia da operação.":
+    "5+ years of hands-on experience in software and applied AI: building APIs, automations, multi-agent systems and services that run day-to-day operations.",
+  "Currículo": "Resume",
+  "arquitetura de sistemas": "systems architecture",
+  "IA e agentes": "AI & agents",
+  "Agentes · Skills": "Agents · Skills",
+  "Subagentes · Tool use": "Subagents · Tool use",
+
+  // Carreira
+  "/ carreira": "/ career",
+  "trabalho": "work",
+  "estudos": "education",
+  "01/2025 → hoje": "01/2025 → present",
+  "04/2021 → hoje": "04/2021 → present",
+  "Sistemas internos da operação, da integração com APIs à automação de processos de plataformas de mídia e CRM. Coordenação de uma das equipes e responsabilidade por uma carteira de R$ 300 mil+ de investimento mensal.":
+    "The operation's internal systems, from API integration to process automation across media platforms and CRM. Leadership of one of the teams and responsibility for a portfolio with R$300k+ in monthly ad spend.",
+  "Biblioteca de relatórios com integração via API": "Report library with API integration",
+  "para controle de performance e orçamento diário de todos os clientes da carteira, com devolução de 2 horas por dia à operação, cerca de 44 horas por mês. Arquitetura para colocar um cliente novo em produção já no kickoff.":
+    "for daily performance and budget control across the entire client portfolio, giving 2 hours a day back to the operation, around 44 hours a month. Architecture that puts a new client into production at kickoff.",
+  "Automações em Node.js": "Node.js automations",
+  "para transcrição e desdobramento de atas de reunião pelas APIs do Google Calendar e Google Docs, vinculadas a um modelo de linguagem. Registro dos disparos em SQLite, sem duplicidade de envio em reexecução.":
+    "for transcribing and breaking down meeting notes through the Google Calendar and Google Docs APIs, wired to a language model. Dispatches tracked in SQLite, with no duplicate sends on re-run.",
+  "Serviço em Java e Spring Boot": "Java and Spring Boot service",
+  ", sem servidor web, com consulta à Meta Graph API e ao Google Ads via GAQL, comparação de períodos e entrega do consolidado semanal por webhook.":
+    ", with no web server, that queries the Meta Graph API and Google Ads via GAQL, compares periods and delivers the weekly summary over a webhook.",
+  "Análise e Desenvolvimento de Sistemas": "Systems Analysis and Development",
+  "Trabalho de conclusão: NutriApp, aplicativo mobile para controle de macronutrientes e alimentação saudável, em React Native e SQLite.":
+    "Final project: NutriApp, a mobile app for macronutrient tracking and healthy eating, in React Native and SQLite.",
+  "Camada de dados da operação, da modelagem e dos coletores agendados à primeira versão da biblioteca de relatórios, com integração de cinco plataformas de anúncio e CRM.":
+    "The operation's data layer, from modeling and scheduled collectors to the first version of the report library, with five ad platforms and the CRM integrated.",
+  "Automações em Google Apps Script": "Google Apps Script automations",
+  "para coleta e tratamento de dados, origem da biblioteca de relatórios usada pelo time de operação.":
+    "for data collection and processing, the origin of the report library used by the operations team.",
+  "Rotinas de consolidação de dados de múltiplas plataformas em relatórios recorrentes, com":
+    "Routines that consolidate data from multiple platforms into recurring reports,",
+  "fim da montagem manual de cada entrega": "ending the manual assembly of every delivery",
+  "Definição de métricas de negócio e identificação de gargalos de conversão a partir dos dados que essas rotinas produziam.":
+    "Definition of business metrics and identification of conversion bottlenecks from the data those routines produced.",
+  "Automação das operações recorrentes de campanha, da configuração em lote ao rastreamento de conversão, com o CRM como fonte da verdade.":
+    "Automation of recurring campaign operations, from bulk setup to conversion tracking, with the CRM as the source of truth.",
+  "Automações para o operacional de campanhas": "Automations for campaign operations",
+  "em Meta Ads, Google Ads, TikTok Ads e Microsoft Advertising, com criação e edição em massa a partir de planilhas parametrizadas.":
+    "across Meta Ads, Google Ads, TikTok Ads and Microsoft Advertising, with bulk creation and editing from parameterized spreadsheets.",
+  "Estruturação de campanhas por etapa de funil, e implementação e validação do rastreamento de conversão.":
+    "Campaign structuring by funnel stage, plus implementation and validation of conversion tracking.",
+  "Produtos próprios e entregas para clientes, de coletores de dados e automação a aplicações completas em web e mobile.":
+    "Own products and client work, from data collectors and automation to complete web and mobile applications.",
+  "Aplicação PWA de finanças": "Finance PWA",
+  ", local-first, em React, TypeScript e IndexedDB, com testes unitários em Vitest e ponta a ponta em Playwright.":
+    ", local-first, in React, TypeScript and IndexedDB, with unit tests in Vitest and end-to-end tests in Playwright.",
+  "Aplicação de estudo de mercado": "Market study application",
+  "em Node.js e Python com montagem de análises a partir de dados públicos.":
+    "in Node.js and Python that builds analyses from public data.",
+  "267 empresas analisadas": "267 companies analyzed",
+  "na primeira rodada.": "on the first run.",
+  "Ambiente de engenharia assistida por agentes": "Agent-assisted engineering environment",
+  ", skills reutilizáveis por domínio, subagentes especializados em execução paralela, integrações MCP próprias e fluxo spec-driven com prompts versionados.":
+    ", with reusable domain skills, specialized subagents running in parallel, custom MCP integrations and a spec-driven flow with versioned prompts.",
+  "Publicação como open source": "Published as open source",
+  "Técnico em Eletrônica": "Electronics Technician",
+  "Montagem e diagnóstico de dispositivos eletrônicos para indústrias de tecnologia e automação, com manutenção preventiva e relatórios de diagnóstico.":
+    "Assembly and diagnosis of electronic devices for technology and automation industries, with preventive maintenance and diagnostic reports.",
+  "Robótica com Arduino e programação em linguagem C em nível avançado. Primeira formação técnica e prática em desenvolvimento.":
+    "Robotics with Arduino and advanced C programming. My first technical, hands-on training in development.",
+
+  // Stack
+  "Automação": "Automation",
+  "Front-end e mobile": "Front-end & mobile",
+  "Dados": "Data",
+  "Qualidade e infra": "Quality & infra",
+
+  // Sistemas
+  "/ sistemas": "/ systems",
+  "Back-end e integrações de dados em produção: APIs, processamento, consolidação e automação de processos, validados no uso diário.":
+    "Back-end and data integrations in production: APIs, processing, consolidation and process automation, proven in daily use.",
+  "Central de Relatórios": "Report Hub",
+  "Biblioteca integrada a Meta, Google, TikTok, LinkedIn, GA4 e CRMs, que gera um relatório completo em alguns cliques. Substitui a montagem manual em Google Slides, de 2 h em média por relatório. Cliente novo entra em produção já no kickoff.":
+    "Library integrated with Meta, Google, TikTok, LinkedIn, GA4 and CRMs, that builds a complete report in a few clicks. It replaces manual assembly in Google Slides, 2 hours per report on average. New clients go live at kickoff.",
+  "44 h": "44 h",
+  "devolvidas ao time por mês": "given back to the team monthly",
+  "sistema interno": "internal system",
+  "Fechamento Semanal": "Weekly Report",
+  "Serviço em Java que lê as plataformas de anúncio, fecha o período toda quinta e entrega o texto pronto por API. Substitui o fechamento manual, que atrasava a leitura do resultado. Roda uma vez e encerra, com credenciais fora do código.":
+    "Java service that reads the ad platforms, closes the period every Thursday and delivers the finished text over an API. It replaces the manual process that delayed the results. It runs once and exits, with credentials kept out of the code.",
+
+  // Prévia: Central de Relatórios
+  "Relatório mensal com dados de exemplo: receita, ROAS, investimento e vendas mês a mês":
+    "Monthly report with sample data: revenue, ROAS, ad spend and sales month by month",
+  "Relatório · dezembro": "Report · December",
+  "dados de exemplo": "sample data",
+  "R$ 677 mil": "R$677k",
+  "R$ 72 mil": "R$72k",
+  "receita no CRM": "CRM revenue",
+  "investido": "spent",
+  "1.240": "1,240",
+  "vendas": "sales",
+  "Mês a mês": "Month by month",
+  "Receita": "Revenue",
+  "Investimento": "Ad spend",
+  "Invest.": "Spend",
+  "9,4": "9.4",
+  "6,1": "6.1",
+  "6,7": "6.7",
+  "6,5": "6.5",
+  "7,5": "7.5",
+  "8,2": "8.2",
+  "jul": "Jul",
+  "ago": "Aug",
+  "set": "Sep",
+  "out": "Oct",
+  "nov": "Nov",
+  "dez": "Dec",
+
+  // Prévia: Fechamento Semanal
+  "Quadro de reports na fila, em montagem e entregues, com o envio por API no terminal":
+    "Board of queued, in-progress and delivered reports, with the API dispatch in the terminal",
+  "Na fila": "Queued",
+  "Montando": "Building",
+  "Entregues": "Delivered",
+  "mês fechado": "full month",
+  "toda quinta": "every Thursday",
+  "✓ enviado": "✓ sent",
+  "1 a 30/11": "Nov 1–30",
+  "1 a 9/12": "Dec 1–9",
+  "1 a 16/12": "Dec 1–16",
+  "1 a 25/11": "Nov 1–25",
+  "1 a 18/11": "Nov 1–18",
+  "1 a 10/11": "Nov 1–10",
+  "1 a 5/11": "Nov 1–5",
+  "Periodo: 2026-11-01 a 2026-11-25": "Period: 2026-11-01 to 2026-11-25",
+  "Enviado via API.": "Sent via API.",
+  "Disparo #8 registrado.": "Dispatch #8 logged.",
+
+  // IA e agentes
+  "/ ia e agentes": "/ ai & agents",
+  "Aplicações de IA generativa e agentes em produção, que combinam LLMs, automação e integrações externas, com projetos open source.":
+    "Generative AI applications and agents in production, combining LLMs, automation and external integrations, with open source projects.",
+  "Ata → Tarefa": "Notes → Tasks",
+  "Serviço que lê a ata da reunião, separa com um LLM as demandas do cliente e da empresa e envia o resumo ao canal do cliente por API. SQLite registra cada envio, então reexecutar nunca duplica.":
+    "Service that reads the meeting notes, uses an LLM to split client and company action items, and sends the summary to the client's channel over an API. SQLite logs every send, so re-running never duplicates.",
+  "Estudo de Mercado": "Market Study",
+  "Agente que monta um estudo de mercado local só com dados públicos, mapeando posicionamento e investimento em mídia das marcas de uma região. Substitui semanas de pesquisa manual, que ficava desatualizada antes de terminar.":
+    "Agent that builds a local market study from public data only, mapping the positioning and media investment of the brands in a region. It replaces weeks of manual research that went stale before it was finished.",
+  "empresas na primeira rodada": "companies on the first run",
+  "Agente de IA": "AI agent",
+
+  // Prévia: Ata → Tarefa
+  "Frases da ata de uma reunião viram demandas enviadas por API": "Sentences from meeting notes become action items sent over an API",
+  "Anotações do Gemini": "Notes by Gemini",
+  "Transcrição": "Transcript",
+  "Cliente:": "Client:",
+  "a gente queria": "we'd like",
+  "subir mais uns 3 criativos novos": "to launch 3 more creatives",
+  "pro Instagram essa semana, focado em conversão": "on Instagram this week, focused on conversion",
+  "que o orçamento fosse pra 2 mil reais": "to raise the budget to R$2,000",
+  "Empresa:": "Company:",
+  "fechado, eu calculo o reajuste e já deixo programado pra sexta.": "deal, I'll work out the change and schedule it for Friday.",
+  "E a gente revisa os números na próxima reunião.": "And we'll review the numbers in the next meeting.",
+  "Atas": "Notes",
+  "Demandas Empresa:": "Company action items:",
+  "• Subir 3 criativos novos até sexta-feira": "• Launch 3 more creatives by Friday",
+  "• Aumentar o orçamento para R$ 2.000": "• Raise the budget to R$2,000",
+
+  // Prévia: Estudo de Mercado
+  "Mapa do Sudeste em relevo e página do estudo com o público da região":
+    "Raised map of southeastern Brazil and the study page with the region's audience",
+  "Estudo de mercado": "Market study",
+  "Público da região": "Regional audience",
+  "44,4 mi": "44.4M",
+  "20,5 mi": "20.5M",
+  "16,1 mi": "16.1M",
+  "81 mi": "81M",
+  "63,3 mi": "63.3M",
+  "pessoas": "people",
+  "adultos": "adults",
+  "mulheres": "women",
+  "Adultos por idade, em milhões": "Adults by age, in millions",
+  "8,0": "8.0",
+  "12,1": "12.1",
+  "13,0": "13.0",
+  "15,9": "15.9",
+  "14,3": "14.3",
+
+  // Agentes e skills
+  "Agentes e skills open source": "Open source agents and skills",
+  "subagente": "subagent",
+  "Planeja antes de qualquer código: aponta riscos, sugere especialistas e stack, define a ordem de execução. Só lê, nunca altera nada.":
+    "Plans before any code: flags risks, suggests specialists and stack, sets the execution order. Read-only, it never changes anything.",
+  "Lê os arquivos alterados com um olhar de fora e devolve nota de 0 a 10, problemas e próximo passo.":
+    "Reads the changed files with fresh eyes and returns a 0 to 10 score, the issues and the next step.",
+  "Mostra quem anuncia num nicho, quantos anúncios, há quanto tempo e qual criativo, sem chave de API.":
+    "Shows who advertises in a niche, how many ads, for how long and with which creative, no API key needed.",
+  "Separa percepção de dado verificável: toda afirmação externa tem fonte e a queixa do cliente é quantificada antes de virar plano.":
+    "Separates perception from verifiable data: every external claim has a source, and client complaints are quantified before they become a plan.",
+
+  // Apps
+  "Aplicações próprias, cada uma com um desafio técnico distinto de arquitetura, modelagem de dados e performance.":
+    "My own applications, each with a distinct technical challenge in architecture, data modeling and performance.",
+  "Logo do Lift Tracker": "Lift Tracker logo",
+  "Logo do Macro": "Macro logo",
+  "Logo do Finance Control": "Finance Control logo",
+  "em desenvolvimento": "in development",
+  "App de treino que independe de internet, gravando cada série direto em um banco local com SQLite, então nunca espera a rede, nem na academia com sinal ruim. A sincronização com PostgreSQL, por uma API em Java com Spring Boot, está em desenvolvimento.":
+    "Workout app that doesn't depend on the internet: every set is saved straight to a local SQLite database, so it never waits for the network, even in a gym with poor signal. Sync with PostgreSQL, through a Java and Spring Boot API, is in development.",
+  "MVP do TCC": "final project MVP",
+  "App de registro de refeições que calcula os macronutrientes e gera relatórios de consumo, para acabar com a conta manual a cada refeição. O MVP nasceu como NutriApp, meu trabalho de conclusão de curso na Unisinos, em React Native com SQLite.":
+    "Meal logging app that calculates macronutrients and generates consumption reports, so nobody has to do the math at every meal. The MVP started as NutriApp, my final project at Unisinos, in React Native with SQLite.",
+  "repositório privado": "private repository",
+  "PWA de finanças pessoais que roda inteiro no navegador, sem conta nem servidor: os dados ficam no IndexedDB e o app abre sem internet. Lança receita, despesa, compra parcelada e fatura de cartão, com as regras de negócio isoladas de qualquer I/O em camadas de dependência unidirecional.":
+    "Personal finance PWA that runs entirely in the browser, with no account or server: data stays in IndexedDB and the app opens offline. It tracks income, expenses, installment purchases and credit card bills, with business rules isolated from any I/O in layers with one-way dependencies.",
+  "módulos TypeScript, 25 suítes de teste": "TypeScript modules, 25 test suites",
+
+  // Contato e rodapé
+  "/ contato": "/ contact",
+  "Vamos nos conectar!": "Let's connect!",
+  "E-mail": "Email",
+  "© 2026 · Código sob": "© 2026 · Code under the",
+  "licença MIT": "MIT license",
+  "Voltar ao topo": "Back to top",
+
+  // Links que mudam com o idioma
+  "/curriculo-pedro-schell.pdf": "/resume-pedro-schell.pdf",
+  "https://wa.me/555198229036?text=Ol%C3%A1%2C%20Pedro%21%20Vim%20pelo%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar.":
+    "https://wa.me/555198229036?text=Hi%20Pedro%21%20I%20found%20your%20portfolio%20and%20would%20like%20to%20talk.",
+};
