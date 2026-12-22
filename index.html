@@ -191,7 +191,7 @@
               <ul>
                 <li><b>Biblioteca de relatórios com integração via API</b> para controle de performance e orçamento diário de todos os clientes da carteira, com devolução de 2 horas por dia à operação, cerca de 44 horas por mês. Arquitetura para colocar um cliente novo em produção já no kickoff.</li>
                 <li><b>Automações em Node.js</b> para transcrição e desdobramento de atas de reunião pelas APIs do Google Calendar e Google Docs, vinculadas a um modelo de linguagem. Registro dos disparos em SQLite, sem duplicidade de envio em reexecução.</li>
-                <li><b>Serviço em Java e Spring Boot</b>, sem servidor web, com consulta à Meta Graph API e ao Google Ads via GAQL, comparação de períodos e entrega do consolidado semanal por webhook.</li>
+                <li><b>Automação de report em Java e Spring Boot</b>, sem servidor web, com consulta à Meta Graph API e ao Google Ads via GAQL, comparação de períodos e entrega do report por webhook.</li>
               </ul>
             </details>
           </article>
@@ -320,7 +320,7 @@
       </section>
       <section class="secao" id="sistemas">
         <h2>/ sistemas</h2>
-        <p class="subtitulo">Back-end e integrações de dados em produção: APIs, processamento, consolidação e automação de processos, validados no uso diário.</p>
+        <p class="subtitulo">Principais projetos de back-end e integrações de dados em produção: APIs, processamento, consolidação e automação, validados no uso diário.</p>
         <div class="grade">
           <article class="cartao projeto">
             <div class="projeto-imagem">
@@ -328,7 +328,7 @@
             </div>
             <div class="projeto-corpo">
               <h3>Central de Relatórios</h3>
-              <p>Biblioteca integrada a Meta, Google, TikTok, LinkedIn, GA4 e CRMs, que gera um relatório completo em alguns cliques. Substitui a montagem manual em Google Slides, de 2 h em média por relatório. Cliente novo entra em produção já no kickoff.</p>
+              <p>Biblioteca integrada a Meta, Google, TikTok, LinkedIn, GA4 e CRMs, capaz de gerar um relatório completo e personalizado em poucos cliques. Na operação, substituiu a montagem manual e economiza cerca de 2 horas por dia do time. Clientes novos entram em produção já no kickoff.</p>
               <div class="projeto-numero">44 h<small>devolvidas ao time por mês</small></div>
               <div class="etiquetas"><span>JavaScript</span><span>APIs</span><span>SQL</span></div>
               <div class="projeto-rodape"><i>sistema interno</i></div>
@@ -336,11 +336,11 @@
           </article>
           <article class="cartao projeto">
             <div class="projeto-imagem">
-              <div class="previa previa-fechamento" role="img" aria-label="Quadro de reports na fila, em montagem e entregues, com o envio por API no terminal"><div class="quadro"><div class="lista l1"><h5>Na fila</h5><div class="tarefa "><div class="marcas"><i style="background:#f2b134"></i><i style="background:#7a5bd0"></i></div><b>1 a 30/11</b><span>mês fechado</span></div><div class="tarefa "><div class="marcas"><i style="background:#f2b134"></i></div><b>1 a 9/12</b><span>toda quinta</span></div><div class="tarefa "><div class="marcas"><i style="background:#f2b134"></i></div><b>1 a 16/12</b><span>toda quinta</span></div></div><div class="lista l2"><h5>Montando</h5><div class="sombra"></div><div class="tarefa solto"><div class="marcas"><i style="background:#e0632f"></i><i style="background:#7a5bd0"></i></div><b>1 a 25/11</b><span class="ok">✓ Meta Ads</span><span class="ok">✓ Google Ads</span><span class="ok">✓ TikTok Ads</span><span class="ok">✓ LinkedIn Ads</span><span class="ok">✓ Microsoft Ads</span></div><div class="respiro"></div></div><div class="lista l3"><h5>Entregues</h5><div class="tarefa "><div class="marcas"><i style="background:#3fa66b"></i></div><b>1 a 18/11</b><span class="ok">✓ enviado</span></div><div class="tarefa "><div class="marcas"><i style="background:#3fa66b"></i></div><b>1 a 10/11</b><span class="ok">✓ enviado</span></div><div class="tarefa "><div class="marcas"><i style="background:#3fa66b"></i></div><b>1 a 5/11</b><span class="ok">✓ enviado</span></div></div></div><div class="console"><div class="cmd">./report.command</div><div class="">Periodo: 2026-11-01 a 2026-11-25</div><div class="ok">Enviado via API.</div><div class="ok">Disparo #8 registrado.</div></div></div>
+              <div class="previa previa-fechamento" role="img" aria-label="Quadro de reports na fila, em montagem e entregues, com o envio por API no terminal"><div class="quadro"><div class="lista l1"><h5>Na fila</h5><div class="tarefa "><div class="marcas"><i style="background:#f2b134"></i><i style="background:#7a5bd0"></i></div><b>1 a 30/11</b><span>mês fechado</span></div><div class="tarefa "><div class="marcas"><i style="background:#f2b134"></i></div><b>1 a 9/12</b><span>data escolhida</span></div><div class="tarefa "><div class="marcas"><i style="background:#f2b134"></i></div><b>1 a 16/12</b><span>data escolhida</span></div></div><div class="lista l2"><h5>Montando</h5><div class="sombra"></div><div class="tarefa solto"><div class="marcas"><i style="background:#e0632f"></i><i style="background:#7a5bd0"></i></div><b>1 a 25/11</b><span class="ok">✓ Meta Ads</span><span class="ok">✓ Google Ads</span><span class="ok">✓ TikTok Ads</span><span class="ok">✓ LinkedIn Ads</span><span class="ok">✓ Microsoft Ads</span></div><div class="respiro"></div></div><div class="lista l3"><h5>Entregues</h5><div class="tarefa "><div class="marcas"><i style="background:#3fa66b"></i></div><b>1 a 18/11</b><span class="ok">✓ enviado</span></div><div class="tarefa "><div class="marcas"><i style="background:#3fa66b"></i></div><b>1 a 10/11</b><span class="ok">✓ enviado</span></div><div class="tarefa "><div class="marcas"><i style="background:#3fa66b"></i></div><b>1 a 5/11</b><span class="ok">✓ enviado</span></div></div></div><div class="console"><div class="cmd">./report.command</div><div class="">Periodo: 2026-11-01 a 2026-11-25</div><div class="ok">Enviado via API.</div><div class="ok">Disparo #8 registrado.</div></div></div>
             </div>
             <div class="projeto-corpo">
-              <h3>Fechamento Semanal</h3>
-              <p>Serviço em Java que lê as plataformas de anúncio, fecha o período toda quinta e entrega o texto pronto por API. Substitui o fechamento manual, que atrasava a leitura do resultado. Roda uma vez e encerra, com credenciais fora do código.</p>
+              <h3>Automação de Report</h3>
+              <p>Serviço em Java e Spring Boot que consulta as APIs das plataformas de anúncio com autenticação OAuth, consolida os dados por grupo de campanhas e entrega o report via webhook, pronto para envio ao cliente. Data, contas, campanhas e metas são parametrizáveis. Substitui a montagem manual e guarda o log de cada disparo.</p>
               <div class="etiquetas">
                 <span>Java</span>
                 <span>Spring Boot</span>
@@ -362,10 +362,11 @@
             </div>
             <div class="projeto-corpo">
               <h3>Ata → Tarefa</h3>
-              <p>Serviço que lê a ata da reunião, separa com um LLM as demandas do cliente e da empresa e envia o resumo ao canal do cliente por API. SQLite registra cada envio, então reexecutar nunca duplica.</p>
+              <p>Serviço em Node.js que lê as transcrições de reunião pelas APIs do Google com OAuth, extrai as demandas do cliente e da empresa em JSON com um LLM via Groq e envia ao canal de cada cliente via API. O log em SQLite evita envios duplicados.</p>
               <div class="etiquetas">
                 <span>Node.js</span>
                 <span>LLM</span>
+                <span>Groq</span>
                 <span>SQLite</span>
                 <span>Google APIs</span>
               </div>
@@ -380,9 +381,9 @@
             </div>
             <div class="projeto-corpo">
               <h3>Estudo de Mercado</h3>
-              <p>Agente que monta um estudo de mercado local só com dados públicos, mapeando posicionamento e investimento em mídia das marcas de uma região. Substitui semanas de pesquisa manual, que ficava desatualizada antes de terminar.</p>
-              <div class="projeto-numero">267<small>empresas na primeira rodada</small></div>
-              <div class="etiquetas"><span>JavaScript</span><span>Agente de IA</span></div>
+              <p>Serviço que monta um estudo de mercado com dados públicos, coletados via web scraping e APIs. Subagentes em paralelo pesquisam posicionamento, criativos e mídia de cada marca, e um agente revisor confere os números. Substitui semanas de pesquisa manual.</p>
+              <div class="projeto-numero">267<small>empresas analisadas</small></div>
+              <div class="etiquetas"><span>JavaScript</span><span>Playwright</span><span>Subagentes</span></div>
               <div class="projeto-rodape">
                 <a href="https://github.com/pedroschell/market-study-agent" target="_blank" rel="noopener noreferrer">github →</a>
               </div>
@@ -430,7 +431,7 @@
                   <div class="projeto-rodape"><i>em desenvolvimento</i></div>
                 </div>
               </div>
-              <p>App de treino que independe de internet, gravando cada série direto em um banco local com SQLite, então nunca espera a rede, nem na academia com sinal ruim. A sincronização com PostgreSQL, por uma API em Java com Spring Boot, está em desenvolvimento.</p>
+              <p>App de treino que independe de internet: séries, repetições e cargas são gravadas direto em um banco SQLite no aparelho, ao lado do que foi feito na sessão anterior. Uma API em Java com Spring Boot, em desenvolvimento, sincroniza com o PostgreSQL: aplica cada lote em uma única transação e usa UUIDs gerados no app, então reenviar nunca duplica registros.</p>
               <div class="etiquetas">
                 <span>React Native</span>
                 <span>Java</span>
