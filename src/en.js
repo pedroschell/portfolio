@@ -22,8 +22,6 @@ export const en = {
   "Currículo": "Resume",
   "arquitetura de sistemas": "systems architecture",
   "IA e agentes": "AI & agents",
-  "Agentes · Skills": "Agents · Skills",
-  "Subagentes · Tool use": "Subagents · Tool use",
 
   // Carreira
   "/ carreira": "/ career",
@@ -39,9 +37,9 @@ export const en = {
   "Automações em Node.js": "Node.js automations",
   "para transcrição e desdobramento de atas de reunião pelas APIs do Google Calendar e Google Docs, vinculadas a um modelo de linguagem. Registro dos disparos em SQLite, sem duplicidade de envio em reexecução.":
     "for transcribing and breaking down meeting notes through the Google Calendar and Google Docs APIs, wired to a language model. Dispatches tracked in SQLite, with no duplicate sends on re-run.",
-  "Serviço em Java e Spring Boot": "Java and Spring Boot service",
-  ", sem servidor web, com consulta à Meta Graph API e ao Google Ads via GAQL, comparação de períodos e entrega do consolidado semanal por webhook.":
-    ", with no web server, that queries the Meta Graph API and Google Ads via GAQL, compares periods and delivers the weekly summary over a webhook.",
+  "Automação de report em Java e Spring Boot": "Report automation in Java and Spring Boot",
+  ", sem servidor web, com consulta à Meta Graph API e ao Google Ads via GAQL, comparação de períodos e entrega do report por webhook.":
+    ", with no web server: it queries the Meta Graph API and Google Ads via GAQL, compares periods and delivers the report over a webhook.",
   "Análise e Desenvolvimento de Sistemas": "Systems Analysis and Development",
   "Trabalho de conclusão: NutriApp, aplicativo mobile para controle de macronutrientes e alimentação saudável, em React Native e SQLite.":
     "Final project: NutriApp, a mobile app for macronutrient tracking and healthy eating, in React Native and SQLite.",
@@ -90,17 +88,17 @@ export const en = {
 
   // Sistemas
   "/ sistemas": "/ systems",
-  "Back-end e integrações de dados em produção: APIs, processamento, consolidação e automação de processos, validados no uso diário.":
-    "Back-end and data integrations in production: APIs, processing, consolidation and process automation, proven in daily use.",
+  "Principais projetos de back-end e integrações de dados em produção: APIs, processamento, consolidação e automação, validados no uso diário.":
+    "Main back-end projects and data integrations in production: APIs, processing, consolidation and automation, proven in daily use.",
   "Central de Relatórios": "Report Hub",
-  "Biblioteca integrada a Meta, Google, TikTok, LinkedIn, GA4 e CRMs, que gera um relatório completo em alguns cliques. Substitui a montagem manual em Google Slides, de 2 h em média por relatório. Cliente novo entra em produção já no kickoff.":
-    "Library integrated with Meta, Google, TikTok, LinkedIn, GA4 and CRMs, that builds a complete report in a few clicks. It replaces manual assembly in Google Slides, 2 hours per report on average. New clients go live at kickoff.",
+  "Biblioteca integrada a Meta, Google, TikTok, LinkedIn, GA4 e CRMs, capaz de gerar um relatório completo e personalizado em poucos cliques. Na operação, substituiu a montagem manual e economiza cerca de 2 horas por dia do time. Clientes novos entram em produção já no kickoff.":
+    "Library integrated with Meta, Google, TikTok, LinkedIn, GA4 and CRMs, able to build a complete, customized report in a few clicks. In daily operations, it replaced manual assembly and saves the team around 2 hours a day. New clients go live at kickoff.",
   "44 h": "44 h",
   "devolvidas ao time por mês": "given back to the team monthly",
   "sistema interno": "internal system",
-  "Fechamento Semanal": "Weekly Report",
-  "Serviço em Java que lê as plataformas de anúncio, fecha o período toda quinta e entrega o texto pronto por API. Substitui o fechamento manual, que atrasava a leitura do resultado. Roda uma vez e encerra, com credenciais fora do código.":
-    "Java service that reads the ad platforms, closes the period every Thursday and delivers the finished text over an API. It replaces the manual process that delayed the results. It runs once and exits, with credentials kept out of the code.",
+  "Automação de Report": "Report Automation",
+  "Serviço em Java e Spring Boot que consulta as APIs das plataformas de anúncio com autenticação OAuth, consolida os dados por grupo de campanhas e entrega o report via webhook, pronto para envio ao cliente. Data, contas, campanhas e metas são parametrizáveis. Substitui a montagem manual e guarda o log de cada disparo.":
+    "Java and Spring Boot service that queries the ad platform APIs with OAuth authentication, consolidates the data by campaign group and delivers the report over a webhook, ready to send to the client. Date, accounts, campaigns and targets are configurable. It replaces manual assembly and keeps a log of every run.",
 
   // Prévia: Central de Relatórios
   "Relatório mensal com dados de exemplo: receita, ROAS, investimento e vendas mês a mês":
@@ -130,14 +128,14 @@ export const en = {
   "nov": "Nov",
   "dez": "Dec",
 
-  // Prévia: Fechamento Semanal
+  // Prévia: Automação de Report
   "Quadro de reports na fila, em montagem e entregues, com o envio por API no terminal":
     "Board of queued, in-progress and delivered reports, with the API dispatch in the terminal",
   "Na fila": "Queued",
   "Montando": "Building",
   "Entregues": "Delivered",
   "mês fechado": "full month",
-  "toda quinta": "every Thursday",
+  "data escolhida": "custom date",
   "✓ enviado": "✓ sent",
   "1 a 30/11": "Nov 1–30",
   "1 a 9/12": "Dec 1–9",
@@ -155,13 +153,13 @@ export const en = {
   "Aplicações de IA generativa e agentes em produção, que combinam LLMs, automação e integrações externas, com projetos open source.":
     "Generative AI applications and agents in production, combining LLMs, automation and external integrations, with open source projects.",
   "Ata → Tarefa": "Notes → Tasks",
-  "Serviço que lê a ata da reunião, separa com um LLM as demandas do cliente e da empresa e envia o resumo ao canal do cliente por API. SQLite registra cada envio, então reexecutar nunca duplica.":
-    "Service that reads the meeting notes, uses an LLM to split client and company action items, and sends the summary to the client's channel over an API. SQLite logs every send, so re-running never duplicates.",
+  "Serviço em Node.js que lê as transcrições de reunião pelas APIs do Google com OAuth, extrai as demandas do cliente e da empresa em JSON com um LLM via Groq e envia ao canal de cada cliente via API. O log em SQLite evita envios duplicados.":
+    "Node.js service that reads meeting transcripts through Google APIs with OAuth, extracts client and company action items as JSON with an LLM via Groq, and sends them to each client's channel via API. A SQLite log prevents duplicate sends.",
   "Estudo de Mercado": "Market Study",
-  "Agente que monta um estudo de mercado local só com dados públicos, mapeando posicionamento e investimento em mídia das marcas de uma região. Substitui semanas de pesquisa manual, que ficava desatualizada antes de terminar.":
-    "Agent that builds a local market study from public data only, mapping the positioning and media investment of the brands in a region. It replaces weeks of manual research that went stale before it was finished.",
-  "empresas na primeira rodada": "companies on the first run",
-  "Agente de IA": "AI agent",
+  "Serviço que monta um estudo de mercado com dados públicos, coletados via web scraping e APIs. Subagentes em paralelo pesquisam posicionamento, criativos e mídia de cada marca, e um agente revisor confere os números. Substitui semanas de pesquisa manual.":
+    "Service that builds a market study from public data, collected through web scraping and APIs. Parallel subagents research each brand's positioning, creatives and media, and a reviewer agent checks the numbers. It replaces weeks of manual research.",
+  "empresas analisadas": "companies analyzed",
+  "Subagentes": "Subagents",
 
   // Prévia: Ata → Tarefa
   "Frases da ata de uma reunião viram demandas enviadas por API": "Sentences from meeting notes become action items sent over an API",
@@ -219,8 +217,8 @@ export const en = {
   "Logo do Macro": "Macro logo",
   "Logo do Finance Control": "Finance Control logo",
   "em desenvolvimento": "in development",
-  "App de treino que independe de internet, gravando cada série direto em um banco local com SQLite, então nunca espera a rede, nem na academia com sinal ruim. A sincronização com PostgreSQL, por uma API em Java com Spring Boot, está em desenvolvimento.":
-    "Workout app that doesn't depend on the internet: every set is saved straight to a local SQLite database, so it never waits for the network, even in a gym with poor signal. Sync with PostgreSQL, through a Java and Spring Boot API, is in development.",
+  "App de treino que independe de internet: séries, repetições e cargas são gravadas direto em um banco SQLite no aparelho, ao lado do que foi feito na sessão anterior. Uma API em Java com Spring Boot, em desenvolvimento, sincroniza com o PostgreSQL: aplica cada lote em uma única transação e usa UUIDs gerados no app, então reenviar nunca duplica registros.":
+    "Workout app that doesn't depend on the internet: sets, reps and weights are saved straight to a SQLite database on the device, next to what was done in the previous session. A Java and Spring Boot API, in development, syncs with PostgreSQL: it applies each batch in a single transaction and uses UUIDs generated in the app, so resending never duplicates records.",
   "MVP do TCC": "final project MVP",
   "App de registro de refeições que calcula os macronutrientes e gera relatórios de consumo, para acabar com a conta manual a cada refeição. O MVP nasceu como NutriApp, meu trabalho de conclusão de curso na Unisinos, em React Native com SQLite.":
     "Meal logging app that calculates macronutrients and generates consumption reports, so nobody has to do the math at every meal. The MVP started as NutriApp, my final project at Unisinos, in React Native with SQLite.",
