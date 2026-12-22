@@ -7,14 +7,14 @@ Site pessoal de Pedro Henrique Schell, engenheiro de software com foco em back-e
 ## Conteúdo
 
 - **Experiência e formação:** linha do tempo com trabalho e estudos.
-- **Stack, integrações e automação:** sistemas em produção, cada um com problema e solução.
+- **Competências e sistemas:** tecnologias, idiomas e sistemas em produção, com integrações de API.
+- **IA e agentes:** aplicações com LLM, subagentes e skills open source.
 - **Apps:** aplicativos próprios, com a decisão de arquitetura de cada um.
-- **Skills e MCPs:** ferramentas open source para agentes.
 - **Contato:** e-mail, LinkedIn, GitHub e currículo em PDF.
 
 ## Tecnologias
 
-HTML, CSS e JavaScript sem framework, com Vite como ferramenta de build. Fontes locais, sem dependência externa em tempo de execução. O site está em português.
+HTML, CSS e JavaScript sem framework, com Vite como ferramenta de build. Fontes locais, sem dependência externa em tempo de execução. O site abre em português ou inglês, conforme o navegador, e tem seletor de idioma.
 
 ## Como rodar
 
@@ -28,14 +28,18 @@ O servidor local abre em `http://localhost:5173`.
 ```bash
 npm run build     # gera a pasta dist
 npm run preview   # serve o build
+npm test          # confere traduções e arquivos do site
 ```
 
 ## Estrutura
 
 ```
-index.html        conteúdo do site
-src/style.css     estilos
-public/           fontes, foto, ícone e currículos em PDF
+index.html              conteúdo do site, em português
+src/style.css           estilos
+src/idioma.js           troca de idioma
+src/en.js               tradução para o inglês
+src/traducao.test.js    testes
+public/                 fontes, imagens e currículos em PDF
 ```
 
 ## Licença
