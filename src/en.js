@@ -16,7 +16,7 @@ export const en = {
   // Abertura
   "Engenheiro": "Software",
   "de Software": "Engineer",
-  "e IA.": "& AI.",
+  "Back-End e IA.": "Back-End & AI.",
   "Mais de 5 anos de experiência hands-on em software e IA aplicada: construindo APIs, automações, sistemas multiagente e serviços para o dia a dia da operação.":
     "5+ years of hands-on experience in software and applied AI: building APIs, automations, multi-agent systems and services that run day-to-day operations.",
   "Currículo": "Resume",
