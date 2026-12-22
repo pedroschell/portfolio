@@ -640,7 +640,7 @@ nav a:hover {
 
 .projeto .projeto-rodape a[href*="github.com"]:focus-visible::after {
   outline: 2px solid var(--ciano);
-  outline-offset: 2px;
+  outline-offset: -2px;
 }
 
 .projeto-rodape a[href*="github.com"]::before,
