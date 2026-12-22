@@ -101,7 +101,7 @@ export const en = {
   "44 h": "44 h",
   "devolvidas ao time por mês": "given back to the team monthly",
   "sistema interno": "internal system",
-  "Automação de Report": "Report Automation",
+  "Automação de Report de Anúncios": "Ads Report Automation",
   "Serviço em Java e Spring Boot que consulta as APIs das plataformas de anúncio com autenticação OAuth, consolida os dados por grupo de campanhas e entrega o report via webhook, pronto para envio ao cliente. Data, contas, campanhas e metas são parametrizáveis. Substitui a montagem manual e guarda o log de cada disparo.":
     "Java and Spring Boot service that queries the ad platform APIs with OAuth authentication, consolidates the data by campaign group and delivers the report over a webhook, ready to send to the client. Date, accounts, campaigns and targets are configurable. It replaces manual assembly and keeps a log of every run.",
 
