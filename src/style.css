@@ -602,6 +602,33 @@ nav a:hover {
   align-items: flex-start;
 }
 
+.projeto-corpo .projeto-rodape a[href*="github.com"] {
+  margin: -0.75rem;
+  padding: 0.75rem;
+}
+
+/* Projeto com repositório: o link cobre o cartão inteiro */
+.projeto {
+  position: relative;
+}
+
+.projeto .projeto-rodape a[href*="github.com"]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  border-radius: 1.4375rem;
+}
+
+.projeto .projeto-rodape a[href*="github.com"]:focus-visible {
+  outline: none;
+}
+
+.projeto .projeto-rodape a[href*="github.com"]:focus-visible::after {
+  outline: 2px solid var(--ciano);
+  outline-offset: 2px;
+}
+
 .projeto-rodape a[href*="github.com"]::before,
 .agente-link::before {
   content: "";
