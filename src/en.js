@@ -9,6 +9,7 @@ export const en = {
   // Menu
   "início": "home",
   "carreira": "career",
+  "competências": "skills",
   "sistemas": "systems",
   "ia e agentes": "ai & agents",
   "contato": "contact",
@@ -17,8 +18,8 @@ export const en = {
   "Engenheiro": "Software",
   "de Software": "Engineer",
   "Back-End e IA.": "Back-End & AI.",
-  "Mais de 5 anos de experiência hands-on em software e IA aplicada: construindo APIs, automações, sistemas multiagente e serviços para o dia a dia da operação.":
-    "5+ years of hands-on experience in software and applied AI: building APIs, automations, multi-agent systems and services that run day-to-day operations.",
+  "Mais de 5 anos em automação e dados, com back-end em Java e Node.js: APIs, sistemas multiagente e serviços para o dia a dia da operação.":
+    "5+ years in automation and data, with Java and Node.js back-end: APIs, multi-agent systems and services that run day-to-day operations.",
   "Currículo": "Resume",
   "arquitetura de sistemas": "systems architecture",
   "IA e agentes": "AI & agents",
@@ -85,6 +86,10 @@ export const en = {
   "Front-end e mobile": "Front-end & mobile",
   "Dados": "Data",
   "Qualidade e infra": "Quality & infra",
+  "/ competências": "/ skills",
+  "Idiomas": "Languages",
+  "Português nativo, inglês avançado, espanhol básico a intermediário":
+    "Portuguese native, English advanced, Spanish basic to intermediate",
 
   // Sistemas
   "/ sistemas": "/ systems",
@@ -229,7 +234,7 @@ export const en = {
 
   // Contato e rodapé
   "/ contato": "/ contact",
-  "Vamos nos conectar!": "Let's connect!",
+  "Três Coroas, RS, Brasil (remoto). Vamos nos conectar!": "Três Coroas, RS, Brazil (remote). Let's connect!",
   "E-mail": "Email",
   "© 2026 · Código sob": "© 2026 · Code under the",
   "licença MIT": "MIT license",
