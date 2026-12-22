@@ -31,7 +31,7 @@ test("toda tradução corresponde a um texto que existe na página", () => {
 
 test("todo arquivo local citado na página existe", () => {
   const faltando = [];
-  for (const achado of html.matchAll(/(?:src|href|content)="(\/[^"]+)"/g)) {
+  for (const achado of html.matchAll(/(?:src|href|content)="(?:https:\/\/www\.pedroschell\.dev)?(\/[^"]+)"/g)) {
     const caminho = achado[1].slice(1);
     const existe = existsSync(new URL(caminho, raiz)) || existsSync(new URL("public/" + caminho, raiz));
     if (!existe) {
