@@ -1,5 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
 import { existsSync, readFileSync } from "node:fs";
 import { en } from "./en.js";
 
@@ -44,4 +45,18 @@ test("todo link que abre em nova aba protege a página de origem", () => {
   const links = html.match(/<a [^>]*target="_blank"[^>]*>/g);
   const inseguros = links.filter((link) => !link.includes('rel="noopener noreferrer"'));
   assert.deepEqual(inseguros, []);
+});
+
+test("a política de segurança libera exatamente os scripts escritos na página", () => {
+  const config = JSON.parse(readFileSync(new URL("vercel.json", raiz), "utf8"));
+  const cabecalhos = config.headers.flatMap((regra) => regra.headers);
+  const politica = cabecalhos.find((cabecalho) => cabecalho.key === "Content-Security-Policy").value;
+  const liberados = politica.match(/'sha256-[^']+'/g);
+
+  const escritos = [];
+  for (const achado of html.matchAll(/<script>([\s\S]*?)<\/script>/g)) {
+    const digital = createHash("sha256").update(achado[1]).digest("base64");
+    escritos.push("'sha256-" + digital + "'");
+  }
+  assert.deepEqual(liberados, escritos);
 });
