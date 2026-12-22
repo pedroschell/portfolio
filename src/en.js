@@ -72,9 +72,9 @@ export const en = {
   "267 empresas analisadas": "267 companies analyzed",
   "na primeira rodada.": "on the first run.",
   "Ambiente de engenharia assistida por agentes": "Agent-assisted engineering environment",
-  ", skills reutilizáveis por domínio, subagentes especializados em execução paralela, integrações MCP próprias e fluxo spec-driven com prompts versionados.":
-    ", with reusable domain skills, specialized subagents running in parallel, custom MCP integrations and a spec-driven flow with versioned prompts.",
-  "Publicação como open source": "Published as open source",
+  ", skills reutilizáveis por domínio, subagentes especializados em execução paralela, integrações MCP e fluxo spec-driven com prompts versionados.":
+    ", with reusable domain skills, specialized subagents running in parallel, MCP integrations and a spec-driven flow with versioned prompts.",
+  "Skills e subagentes publicados como open source": "Skills and subagents published as open source",
   "Técnico em Eletrônica": "Electronics Technician",
   "Montagem e diagnóstico de dispositivos eletrônicos para indústrias de tecnologia e automação, com manutenção preventiva e relatórios de diagnóstico.":
     "Assembly and diagnosis of electronic devices for technology and automation industries, with preventive maintenance and diagnostic reports.",
@@ -82,6 +82,7 @@ export const en = {
     "Robotics with Arduino and advanced C programming. My first technical, hands-on training in development.",
 
   // Stack
+  "APIs e CRM": "APIs & CRM",
   "Automação": "Automation",
   "Front-end e mobile": "Front-end & mobile",
   "Dados": "Data",
@@ -158,8 +159,8 @@ export const en = {
   "Aplicações de IA generativa e agentes em produção, que combinam LLMs, automação e integrações externas, com projetos open source.":
     "Generative AI applications and agents in production, combining LLMs, automation and external integrations, with open source projects.",
   "Ata → Tarefa": "Notes → Tasks",
-  "Serviço em Node.js que lê as transcrições de reunião pelas APIs do Google com OAuth, extrai as demandas do cliente e da empresa em JSON com um LLM via Groq e envia ao canal de cada cliente via API. O log em SQLite evita envios duplicados.":
-    "Node.js service that reads meeting transcripts through Google APIs with OAuth, extracts client and company action items as JSON with an LLM via Groq, and sends them to each client's channel via API. A SQLite log prevents duplicate sends.",
+  "Serviço em Node.js que lê as transcrições de reunião pelas APIs do Google com OAuth, extrai as demandas do cliente e da empresa em JSON com um LLM via Groq e envia ao canal de cada cliente via API. O log em SQLite evita envios duplicados. Substitui a anotação à mão durante a call, e a atenção fica no cliente.":
+    "Node.js service that reads meeting transcripts through Google APIs with OAuth, extracts client and company action items as JSON with an LLM via Groq, and sends them to each client's channel via API. A SQLite log prevents duplicate sends. It replaces note-taking by hand during calls, so attention stays on the client.",
   "Estudo de Mercado": "Market Study",
   "Serviço que monta um estudo de mercado com dados públicos, coletados via web scraping e APIs. Subagentes em paralelo pesquisam posicionamento, criativos e mídia de cada marca, e um agente revisor confere os números. Substitui semanas de pesquisa manual.":
     "Service that builds a market study from public data, collected through web scraping and APIs. Parallel subagents research each brand's positioning, creatives and media, and a reviewer agent checks the numbers. It replaces weeks of manual research.",
