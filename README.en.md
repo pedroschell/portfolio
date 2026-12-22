@@ -7,14 +7,14 @@ Personal site of Pedro Henrique Schell, a software engineer focused on back-end 
 ## Content
 
 - **Experience and education:** timeline of work and studies.
-- **Stack, integrations and automation:** production systems, each with its problem and solution.
+- **Skills and systems:** technologies, languages and production systems, with API integrations.
+- **AI and agents:** LLM applications, open-source subagents and skills.
 - **Apps:** personal applications, with the architecture decision behind each.
-- **Skills and MCPs:** open-source tooling for agents.
 - **Contact:** email, LinkedIn, GitHub and resume in PDF.
 
 ## Technologies
 
-Plain HTML, CSS and JavaScript, with Vite as the build tool. Local fonts, no external runtime dependency. The site is in Portuguese.
+Plain HTML, CSS and JavaScript, with Vite as the build tool. Local fonts, no external runtime dependency. The site opens in Portuguese or English, following the browser, and has a language switch.
 
 ## Running
 
@@ -28,14 +28,18 @@ The local server opens at `http://localhost:5173`.
 ```bash
 npm run build     # generates the dist folder
 npm run preview   # serves the build
+npm test          # checks translations and site files
 ```
 
 ## Structure
 
 ```
-index.html        site content
-src/style.css     styles
-public/           fonts, photo, icon and resumes in PDF
+index.html              site content, in Portuguese
+src/style.css           styles
+src/idioma.js           language switch
+src/en.js               English translation
+src/traducao.test.js    tests
+public/                 fonts, images and resumes in PDF
 ```
 
 ## License
