@@ -22,8 +22,6 @@ export const en = {
   "Currículo": "Resume",
   "arquitetura de sistemas": "systems architecture",
   "IA e agentes": "AI & agents",
-  "Agentes · Skills": "Agents · Skills",
-  "Subagentes · Tool use": "Subagents · Tool use",
 
   // Carreira
   "/ carreira": "/ career",
