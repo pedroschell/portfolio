@@ -286,6 +286,20 @@ svg {
   animation: girar-tracejado 1.2s linear infinite;
 }
 
+/* Desktop e celular deitado: blocos de duas linhas */
+.fluxo-desktop .no rect {
+  width: 236px;
+  height: 130px;
+}
+
+.fluxo-desktop .no text {
+  font-size: 19px;
+}
+
+.fluxo-desktop .no .no-detalhe {
+  font-size: 16px;
+}
+
 @keyframes girar-tracejado {
   to {
     stroke-dashoffset: -14;
@@ -868,9 +882,10 @@ footer .rodape-licenca a:hover {
   }
 
   .hero {
+    --u: 1.1rem;
     min-height: calc(100svh - var(--topo));
     align-content: center;
-    grid-template-columns: minmax(calc(30.5 * var(--u)), 0.85fr) 1.4fr;
+    grid-template-columns: minmax(calc(30.5 * var(--u)), 1fr) minmax(0, calc(43 * var(--u)));
     gap: calc(3.5 * var(--u));
     padding: calc(3.5 * var(--u)) 0 calc(4.75 * var(--u));
   }
@@ -880,7 +895,10 @@ footer .rodape-licenca a:hover {
     margin: 0 0 calc(1.6 * var(--u));
   }
 
+  /* Largura em em: quatro linhas nos dois idiomas, e a troca não move nada */
   .hero-descricao {
+    max-width: 21.5em;
+    text-wrap: balance;
     font-size: max(14px, 1.3125 * var(--u));
   }
 
@@ -896,7 +914,8 @@ footer .rodape-licenca a:hover {
   }
 
   .fluxo-desktop {
-    margin-block: auto;
+    flex: 1 1 0;
+    min-height: 0;
   }
 
   .hero .botoes {
@@ -908,6 +927,12 @@ footer .rodape-licenca a:hover {
   .hero .botoes a {
     padding: calc(0.875 * var(--u)) calc(1.625 * var(--u));
     font-size: max(13px, 1.0625 * var(--u));
+  }
+
+  /* Mesma largura em Currículo e Resume: os ícones não andam na troca de idioma */
+  .hero .botoes a.primario {
+    min-width: 7.75em;
+    text-align: center;
   }
 
   .hero .botoes a.icone {
@@ -931,8 +956,8 @@ footer .rodape-licenca a:hover {
 /* Celular deitado: a abertura inteira cabe na altura da tela */
 @media (orientation: landscape) and (width >= 30em) and (height < 30em) {
   .hero {
-    --u: clamp(7px, 2.2svh, 9.6px);
-    grid-template-columns: 1fr 1.15fr;
+    --u: clamp(7px, min(2.2svh, 1.4vw), 9.6px);
+    grid-template-columns: 1fr min(46 * var(--u), 46vw);
     gap: calc(3 * var(--u));
     padding: calc(1 * var(--u)) 0;
   }
@@ -957,13 +982,33 @@ footer .rodape-licenca a:hover {
     height: 16px;
   }
 
+  .hero-direita {
+    align-self: center;
+  }
+
   .cartao-fluxograma {
     padding: calc(1.6 * var(--u));
+  }
+
+  .fluxograma-titulo {
+    margin-bottom: 0.375rem;
+  }
+
+  .fluxo-desktop {
+    flex: none;
   }
 }
 
 /* Celular pequeno deitado: o menu ocupa o lugar do nome */
 @media (orientation: landscape) and (30em <= width < 46em) {
+  .hero {
+    grid-template-columns: 1fr 40vw;
+  }
+
+  .hero-descricao {
+    font-size: 13px;
+  }
+
   nav {
     grid-template-columns: 1fr auto;
     gap: 0.75rem;
@@ -2269,13 +2314,15 @@ footer .rodape-licenca a:hover {
     font-size: clamp(60%, min(9% + 1vw, 1.3vh), 112.5%);
   }
 
-  /* A abertura acompanha a altura que sobra na tela */
-  .hero {
-    --u: 1.2rem;
-  }
-
   .container {
     max-width: min(137.5rem, (100vh - 44.5rem) * 2.88 + 1.4375rem + 2 * var(--lado));
+  }
+}
+
+/* Monitor alto e largo: a abertura cresce com a altura que sobra na tela */
+@media (orientation: landscape) and (width >= 64em) and (height >= 68.75em) and (min-aspect-ratio: 8/5) {
+  .hero {
+    --u: 1.3rem;
   }
 }
 
