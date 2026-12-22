@@ -2,7 +2,9 @@
 
 [Português](README.md)
 
-Personal site of Pedro Henrique Schell, a software engineer focused on back-end and AI. It covers experience and education, production systems, API integrations, LLM automation, applications, and the skills and MCP integrations published as open source.
+Personal site of Pedro Henrique Schell, a software engineer focused on back-end and AI. It covers experience and education, production systems, API integrations, LLM automation, applications, and the skills and subagents published as open source.
+
+**Website:** [pedroschell.dev](https://pedroschell.dev/github)
 
 ## Content
 

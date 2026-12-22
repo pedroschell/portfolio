@@ -2,7 +2,9 @@
 
 [English](README.en.md)
 
-Site pessoal de Pedro Henrique Schell, engenheiro de software com foco em back-end e IA. Reúne experiência e formação, sistemas em produção, integrações de API, automações com LLM, aplicativos e as skills e integrações MCP publicadas como open source.
+Site pessoal de Pedro Henrique Schell, engenheiro de software com foco em back-end e IA. Reúne experiência e formação, sistemas em produção, integrações de API, automações com LLM, aplicativos e as skills e subagentes publicados como open source.
+
+**Site:** [pedroschell.dev](https://pedroschell.dev/github)
 
 ## Conteúdo
 
