@@ -2,9 +2,9 @@
 // Mudou o texto lá, mude a chave aqui. No npm run dev, texto com acento e sem chave vira aviso no console.
 export const en = {
   // Aba e metadados
-  "Pedro Henrique Schell · Rio Grande do Sul - Brasil": "Pedro Henrique Schell · Rio Grande do Sul - Brazil",
-  "Engenheiro de software com mais de 5 anos de back-end em Java e Node.js. Integrações, automação com IA e apps.":
-    "Software engineer with 5+ years of back-end experience in Java and Node.js. Integrations, AI automation and apps.",
+  "Pedro Henrique Schell · Engenheiro de Software Back-End e IA": "Pedro Henrique Schell · Back-End & AI Software Engineer",
+  "Engenheiro de software. Mais de 5 anos em automação e dados, com back-end em Java e Node.js. Integrações, IA e apps.":
+    "Software engineer. 5+ years in automation and data, with Java and Node.js back-end. Integrations, AI and apps.",
 
   // Menu
   "início": "home",
