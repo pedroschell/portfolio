@@ -1,4 +1,8 @@
+import { inject } from "@vercel/analytics";
 import { en } from "./en.js";
+
+// Initialize Vercel Web Analytics
+inject();
 
 const raiz = document.documentElement;
 const botao = document.querySelector(".idioma");
