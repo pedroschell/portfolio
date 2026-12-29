@@ -224,9 +224,13 @@ export const en = {
   "Logo do Lift Tracker": "Lift Tracker logo",
   "Logo do Macro": "Macro logo",
   "Logo do Finance Control": "Finance Control logo",
-  "em desenvolvimento": "in development",
-  "App de treino que independe de internet: séries, repetições e cargas são gravadas direto em um banco SQLite no aparelho, ao lado do que foi feito na sessão anterior. Uma API em Java com Spring Boot, em desenvolvimento, sincroniza com o PostgreSQL: aplica cada lote em uma única transação e usa UUIDs gerados no app, então reenviar nunca duplica registros.":
-    "Workout app that doesn't depend on the internet: sets, reps and weights are saved straight to a SQLite database on the device, next to what was done in the previous session. A Java and Spring Boot API, in development, syncs with PostgreSQL: it applies each batch in a single transaction and uses UUIDs generated in the app, so resending never duplicates records.",
+  "Tela inicial do Lift Tracker com os treinos salvos": "Lift Tracker home screen with the saved workouts",
+  "Tela de carga do Lift Tracker, com a barra montada, o peso e as séries do dia":
+    "Lift Tracker load screen, with the loaded barbell, the weight and today's sets",
+  "Tela de evolução do Lift Tracker, com o gráfico da carga por sessão":
+    "Lift Tracker progress screen, with a chart of the weight per session",
+  "App de treino que independe de internet: séries, repetições e cargas são gravadas direto em um banco SQLite no aparelho, ao lado do que foi feito na sessão anterior. Uma API em Java com Spring Boot guarda o histórico em PostgreSQL e o devolve em um celular novo: aplica cada lote em uma única transação e usa UUIDs gerados no app, então reenviar nunca duplica registros.":
+    "Workout app that doesn't depend on the internet: sets, reps and weights are saved straight to a SQLite database on the device, next to what was done in the previous session. A Java and Spring Boot API keeps the history in PostgreSQL and restores it on a new phone: it applies each batch in a single transaction and uses UUIDs generated in the app, so resending never duplicates records.",
   "MVP do TCC": "final project MVP",
   "App de registro de refeições que calcula os macronutrientes e gera relatórios de consumo, para acabar com a conta manual a cada refeição. O MVP nasceu como NutriApp, meu trabalho de conclusão de curso na Unisinos, em React Native com SQLite.":
     "Meal logging app that calculates macronutrients and generates consumption reports, so nobody has to do the math at every meal. The MVP started as NutriApp, my final project at Unisinos, in React Native with SQLite.",
