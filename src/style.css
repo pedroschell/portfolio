@@ -1300,7 +1300,7 @@ footer .rodape-licenca a:hover {
 
 /* Celular em pé */
 @media (orientation: portrait) and (width < 40em) {
-  /* Os quatro cartões viram uma faixa que desliza para o lado */
+  /* Os cinco cartões viram uma faixa que desliza para o lado */
   .agentes-grade {
     display: flex;
     gap: 0.875rem;
@@ -2246,14 +2246,14 @@ footer .rodape-licenca a:hover {
     line-height: 1.5;
   }
 
-  /* Agentes e skills: quatro lado a lado, sob os cartões */
+  /* Agentes e skills: cinco lado a lado, sob os cartões */
   .agentes-titulo {
     margin: 1.25rem 0 0.75rem;
     line-height: 1.2;
   }
 
   .agentes-grade {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 1.4375rem;
   }
 
@@ -2324,6 +2324,21 @@ footer .rodape-licenca a:hover {
   .hero {
     --u: 1.3rem;
   }
+/* Tela estreita: com cinco cartões, a etiqueta encostava no link */
+@media (orientation: landscape) and (64em <= width < 90em) {
+  .agentes-grade {
+    gap: 0.875rem;
+  }
+
+  .agente-card {
+    padding-inline: 0.75rem;
+  }
+
+  .agente-tipo {
+    letter-spacing: 0;
+  }
+}
+
 }
 
 /* Quem pede menos movimento no sistema não vê animação nem rolagem suave */

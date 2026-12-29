@@ -215,6 +215,8 @@ export const en = {
     "Shows who advertises in a niche, how many ads, for how long and with which creative, no API key needed.",
   "Separa percepção de dado verificável: toda afirmação externa tem fonte e a queixa do cliente é quantificada antes de virar plano.":
     "Separates perception from verifiable data: every external claim has a source, and client complaints are quantified before they become a plan.",
+  "Padrão de commits com um hook que recusa título fora do formato e uma skill para agentes de IA seguirem a mesma regra.":
+    "Commit standard with a hook that rejects titles outside the format and a skill that makes AI agents follow the same rule.",
 
   // Apps
   "Aplicações próprias, cada uma com um desafio técnico distinto de arquitetura, modelagem de dados e performance.":
