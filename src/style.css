@@ -1318,10 +1318,47 @@ footer .rodape-licenca a:hover {
   }
 }
 
-/* Apps: os três cartões lado a lado quando há largura */
+/* Apps: o cartão com telas à esquerda, os outros dois empilhados à direita */
+.telas {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.875rem;
+  padding: 1.25rem;
+  background: rgba(0, 0, 0, 0.25);
+  border-bottom: 1px solid rgba(79, 184, 204, 0.22);
+}
+
+.telas img {
+  flex: 0 1 auto;
+  min-width: 0;
+  width: 13rem;
+  height: auto;
+  border: 1px solid rgba(79, 184, 204, 0.22);
+  border-radius: 0.875rem;
+}
+
 @media (orientation: landscape) and (width >= 64em) {
   #apps .grade {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .projeto-largo {
+    grid-row: span 2;
+  }
+
+  .telas {
+    flex: 1;
+  }
+
+  #apps .projeto-corpo {
+    gap: 0.75rem;
+    padding-block: 1.25rem;
+  }
+
+  /* As telas encolhem com a altura da janela para a seção caber em uma dobra */
+  .telas img {
+    width: min(13rem, (100vh - 36.75rem) / 2);
   }
 }
 
@@ -2287,6 +2324,21 @@ footer .rodape-licenca a:hover {
   }
 }
 
+/* Tela estreita: com cinco cartões, a etiqueta encostava no link */
+@media (orientation: landscape) and (64em <= width < 90em) {
+  .agentes-grade {
+    gap: 0.875rem;
+  }
+
+  .agente-card {
+    padding-inline: 0.75rem;
+  }
+
+  .agente-tipo {
+    letter-spacing: 0;
+  }
+}
+
 /* Notebook baixo (1366 × 768): menos respiro para a seção caber em uma tela */
 @media (orientation: landscape) and (width >= 64em) and (height < 44em) {
   .secao {
@@ -2324,21 +2376,6 @@ footer .rodape-licenca a:hover {
   .hero {
     --u: 1.3rem;
   }
-/* Tela estreita: com cinco cartões, a etiqueta encostava no link */
-@media (orientation: landscape) and (64em <= width < 90em) {
-  .agentes-grade {
-    gap: 0.875rem;
-  }
-
-  .agente-card {
-    padding-inline: 0.75rem;
-  }
-
-  .agente-tipo {
-    letter-spacing: 0;
-  }
-}
-
 }
 
 /* Quem pede menos movimento no sistema não vê animação nem rolagem suave */

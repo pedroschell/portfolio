@@ -435,16 +435,21 @@
         <h2>/ apps</h2>
         <p class="subtitulo">Aplicações próprias, cada uma com um desafio técnico distinto de arquitetura, modelagem de dados e performance.</p>
         <div class="grade">
-          <article class="cartao projeto">
+          <article class="cartao projeto projeto-largo">
+            <div class="telas">
+              <img src="/previews/lift-treinos.webp" width="780" height="1560" loading="lazy" decoding="async" alt="Tela inicial do Lift Tracker com os treinos salvos">
+              <img src="/previews/lift-carga.webp" width="780" height="1560" loading="lazy" decoding="async" alt="Tela de carga do Lift Tracker, com a barra montada, o peso e as séries do dia">
+              <img src="/previews/lift-evolucao.webp" width="780" height="1560" loading="lazy" decoding="async" alt="Tela de evolução do Lift Tracker, com o gráfico da carga por sessão">
+            </div>
             <div class="projeto-corpo">
               <div class="app-topo">
                 <img src="/logo-lift-tracker.svg" width="512" height="512" loading="lazy" decoding="async" alt="Logo do Lift Tracker">
                 <div>
                   <h3>Lift Tracker</h3>
-                  <div class="projeto-rodape"><i>em desenvolvimento</i></div>
+                  <div class="projeto-rodape"><a href="https://github.com/pedroschell/lift-tracker" aria-label="github → lift-tracker" target="_blank" rel="noopener noreferrer">github →</a></div>
                 </div>
               </div>
-              <p>App de treino que independe de internet: séries, repetições e cargas são gravadas direto em um banco SQLite no aparelho, ao lado do que foi feito na sessão anterior. Uma API em Java com Spring Boot, em desenvolvimento, sincroniza com o PostgreSQL: aplica cada lote em uma única transação e usa UUIDs gerados no app, então reenviar nunca duplica registros.</p>
+              <p>App de treino que independe de internet: séries, repetições e cargas são gravadas direto em um banco SQLite no aparelho, ao lado do que foi feito na sessão anterior. Uma API em Java com Spring Boot guarda o histórico em PostgreSQL e o devolve em um celular novo: aplica cada lote em uma única transação e usa UUIDs gerados no app, então reenviar nunca duplica registros.</p>
               <div class="etiquetas">
                 <span>React Native</span>
                 <span>Java</span>
