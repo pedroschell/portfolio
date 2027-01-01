@@ -28,7 +28,6 @@ export const en = {
   "/ carreira": "/ career",
   "trabalho": "work",
   "estudos": "education",
-  "01/2025 → hoje": "01/2025 → present",
   "04/2021 → hoje": "04/2021 → present",
   "Sistemas internos da operação, da integração com APIs à automação de processos de plataformas de mídia e CRM. Coordenação de uma das equipes e responsabilidade por uma carteira de R$ 300 mil+ de investimento mensal.":
     "The operation's internal systems, from API integration to process automation across media platforms and CRM. Leadership of one of the teams and responsibility for a portfolio with R$300k+ in monthly ad spend.",
